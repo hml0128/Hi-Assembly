@@ -1,0 +1,166 @@
+{
+  "새누리당(2012)": {
+    "camp": "con",
+    "camp_wide": "con"
+  },
+  "새누리당(2017)": {
+    "camp": "other",
+    "camp_wide": "con"
+  },
+  "자유한국당": {
+    "camp": "con",
+    "camp_wide": "con"
+  },
+  "미래통합당": {
+    "camp": "con",
+    "camp_wide": "con"
+  },
+  "국민의힘": {
+    "camp": "con",
+    "camp_wide": "con"
+  },
+  "미래한국당": {
+    "camp": "con",
+    "camp_wide": "con"
+  },
+  "국민의미래": {
+    "camp": "con",
+    "camp_wide": "con"
+  },
+  "바른정당": {
+    "camp": "other",
+    "camp_wide": "con"
+  },
+  "새로운보수당": {
+    "camp": "other",
+    "camp_wide": "con"
+  },
+  "더불어민주당": {
+    "camp": "dem",
+    "camp_wide": "pro"
+  },
+  "더불어시민당": {
+    "camp": "dem",
+    "camp_wide": "pro"
+  },
+  "더불어민주연합": {
+    "camp": "dem",
+    "camp_wide": "pro"
+  },
+  "열린민주당": {
+    "camp": "dem",
+    "camp_wide": "pro"
+  },
+  "국민의당(2016)": {
+    "camp": "other",
+    "camp_wide": "third"
+  },
+  "바른미래당": {
+    "camp": "other",
+    "camp_wide": "third"
+  },
+  "민주평화당": {
+    "camp": "other",
+    "camp_wide": "third"
+  },
+  "대안신당": {
+    "camp": "other",
+    "camp_wide": "third"
+  },
+  "민생당": {
+    "camp": "other",
+    "camp_wide": "third"
+  },
+  "국민의당(2020)": {
+    "camp": "other",
+    "camp_wide": "third"
+  },
+  "정의당(2012)": {
+    "camp": "other",
+    "camp_wide": "pro"
+  },
+  "녹색정의당": {
+    "camp": "other",
+    "camp_wide": "pro"
+  },
+  "정의당(2024)": {
+    "camp": "other",
+    "camp_wide": "pro"
+  },
+  "민중당": {
+    "camp": "other",
+    "camp_wide": "pro"
+  },
+  "진보당": {
+    "camp": "other",
+    "camp_wide": "pro"
+  },
+  "기본소득당": {
+    "camp": "other",
+    "camp_wide": "pro"
+  },
+  "시대전환": {
+    "camp": "other",
+    "camp_wide": "third"
+  },
+  "개혁신당": {
+    "camp": "other",
+    "camp_wide": "third"
+  },
+  "새로운미래": {
+    "camp": "other",
+    "camp_wide": "third"
+  },
+  "조국혁신당": {
+    "camp": "other",
+    "camp_wide": "pro"
+  },
+  "우리공화당(2017)": {
+    "camp": "other",
+    "camp_wide": "con"
+  },
+  "우리공화당(2020)": {
+    "camp": "other",
+    "camp_wide": "con"
+  },
+  "자유공화당": {
+    "camp": "other",
+    "camp_wide": "con"
+  },
+  "새민중정당": {
+    "camp": "other",
+    "camp_wide": "pro"
+  },
+  "미래를향한전진4.0": {
+    "camp": "other",
+    "camp_wide": "con"
+  },
+  "친박신당": {
+    "camp": "other",
+    "camp_wide": "con"
+  },
+  "기독자유통일당": {
+    "camp": "other",
+    "camp_wide": "con"
+  },
+  "한국경제당": {
+    "camp": "other",
+    "camp_wide": "con"
+  },
+  "자유통일당": {
+    "camp": "other",
+    "camp_wide": "con"
+  },
+  "한국의희망": {
+    "camp": "other",
+    "camp_wide": "third"
+  },
+  "새진보연합": {
+    "camp": "other",
+    "camp_wide": "pro"
+  },
+  "무소속": {
+    "camp": "other",
+    "camp_wide": "none"
+  }
+}

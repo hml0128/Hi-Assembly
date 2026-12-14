@@ -1,0 +1,1238 @@
+{
+  "source": "e88545337fd0588d91c699020e84685e513e25ab",
+  "words": [
+    {
+      "term": "책임",
+      "group": "status",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 1869,
+          "speakers": 124
+        },
+        "F1|dem|pre": {
+          "usages": 3950,
+          "speakers": 123
+        },
+        "F1|con|post": {
+          "usages": 2359,
+          "speakers": 114
+        },
+        "F1|dem|post": {
+          "usages": 2487,
+          "speakers": 115
+        },
+        "F2|con|pre": {
+          "usages": 1705,
+          "speakers": 103
+        },
+        "F2|dem|pre": {
+          "usages": 2406,
+          "speakers": 166
+        },
+        "F2|con|post": {
+          "usages": 2137,
+          "speakers": 110
+        },
+        "F2|dem|post": {
+          "usages": 4714,
+          "speakers": 170
+        }
+      }
+    },
+    {
+      "term": "민생",
+      "group": "status",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 255,
+          "speakers": 64
+        },
+        "F1|dem|pre": {
+          "usages": 386,
+          "speakers": 77
+        },
+        "F1|con|post": {
+          "usages": 111,
+          "speakers": 45
+        },
+        "F1|dem|post": {
+          "usages": 231,
+          "speakers": 53
+        },
+        "F2|con|pre": {
+          "usages": 197,
+          "speakers": 53
+        },
+        "F2|dem|pre": {
+          "usages": 215,
+          "speakers": 74
+        },
+        "F2|con|post": {
+          "usages": 428,
+          "speakers": 78
+        },
+        "F2|dem|post": {
+          "usages": 729,
+          "speakers": 124
+        }
+      }
+    },
+    {
+      "term": "견제",
+      "group": "status",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 143,
+          "speakers": 46
+        },
+        "F1|dem|pre": {
+          "usages": 245,
+          "speakers": 69
+        },
+        "F1|con|post": {
+          "usages": 219,
+          "speakers": 50
+        },
+        "F1|dem|post": {
+          "usages": 267,
+          "speakers": 59
+        },
+        "F2|con|pre": {
+          "usages": 123,
+          "speakers": 51
+        },
+        "F2|dem|pre": {
+          "usages": 221,
+          "speakers": 61
+        },
+        "F2|con|post": {
+          "usages": 109,
+          "speakers": 50
+        },
+        "F2|dem|post": {
+          "usages": 260,
+          "speakers": 86
+        }
+      }
+    },
+    {
+      "term": "협치",
+      "group": "status",
+      "core": false,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 106,
+          "speakers": 40
+        },
+        "F1|dem|pre": {
+          "usages": 110,
+          "speakers": 44
+        },
+        "F1|con|post": {
+          "usages": 187,
+          "speakers": 52
+        },
+        "F1|dem|post": {
+          "usages": 170,
+          "speakers": 37
+        },
+        "F2|con|pre": {
+          "usages": 91,
+          "speakers": 33
+        },
+        "F2|dem|pre": {
+          "usages": 77,
+          "speakers": 33
+        },
+        "F2|con|post": {
+          "usages": 130,
+          "speakers": 50
+        },
+        "F2|dem|post": {
+          "usages": 176,
+          "speakers": 60
+        }
+      }
+    },
+    {
+      "term": "정쟁",
+      "group": "status",
+      "core": false,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 90,
+          "speakers": 40
+        },
+        "F1|dem|pre": {
+          "usages": 58,
+          "speakers": 30
+        },
+        "F1|con|post": {
+          "usages": 56,
+          "speakers": 30
+        },
+        "F1|dem|post": {
+          "usages": 90,
+          "speakers": 44
+        },
+        "F2|con|pre": {
+          "usages": 78,
+          "speakers": 29
+        },
+        "F2|dem|pre": {
+          "usages": 154,
+          "speakers": 64
+        },
+        "F2|con|post": {
+          "usages": 278,
+          "speakers": 67
+        },
+        "F2|dem|post": {
+          "usages": 224,
+          "speakers": 70
+        }
+      }
+    },
+    {
+      "term": "공정",
+      "group": "identity",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 920,
+          "speakers": 106
+        },
+        "F1|dem|pre": {
+          "usages": 1334,
+          "speakers": 109
+        },
+        "F1|con|post": {
+          "usages": 1517,
+          "speakers": 98
+        },
+        "F1|dem|post": {
+          "usages": 1312,
+          "speakers": 104
+        },
+        "F2|con|pre": {
+          "usages": 1287,
+          "speakers": 94
+        },
+        "F2|dem|pre": {
+          "usages": 1264,
+          "speakers": 144
+        },
+        "F2|con|post": {
+          "usages": 1112,
+          "speakers": 103
+        },
+        "F2|dem|post": {
+          "usages": 1777,
+          "speakers": 152
+        }
+      }
+    },
+    {
+      "term": "불공정",
+      "group": "identity",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 118,
+          "speakers": 40
+        },
+        "F1|dem|pre": {
+          "usages": 193,
+          "speakers": 53
+        },
+        "F1|con|post": {
+          "usages": 206,
+          "speakers": 53
+        },
+        "F1|dem|post": {
+          "usages": 227,
+          "speakers": 67
+        },
+        "F2|con|pre": {
+          "usages": 184,
+          "speakers": 57
+        },
+        "F2|dem|pre": {
+          "usages": 243,
+          "speakers": 80
+        },
+        "F2|con|post": {
+          "usages": 197,
+          "speakers": 53
+        },
+        "F2|dem|post": {
+          "usages": 267,
+          "speakers": 91
+        }
+      }
+    },
+    {
+      "term": "자유",
+      "group": "identity",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 655,
+          "speakers": 102
+        },
+        "F1|dem|pre": {
+          "usages": 1068,
+          "speakers": 110
+        },
+        "F1|con|post": {
+          "usages": 930,
+          "speakers": 102
+        },
+        "F1|dem|post": {
+          "usages": 834,
+          "speakers": 96
+        },
+        "F2|con|pre": {
+          "usages": 756,
+          "speakers": 88
+        },
+        "F2|dem|pre": {
+          "usages": 892,
+          "speakers": 128
+        },
+        "F2|con|post": {
+          "usages": 1028,
+          "speakers": 102
+        },
+        "F2|dem|post": {
+          "usages": 1318,
+          "speakers": 152
+        }
+      }
+    },
+    {
+      "term": "복지",
+      "group": "identity",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 1076,
+          "speakers": 110
+        },
+        "F1|dem|pre": {
+          "usages": 1529,
+          "speakers": 104
+        },
+        "F1|con|post": {
+          "usages": 1451,
+          "speakers": 95
+        },
+        "F1|dem|post": {
+          "usages": 1539,
+          "speakers": 102
+        },
+        "F2|con|pre": {
+          "usages": 670,
+          "speakers": 85
+        },
+        "F2|dem|pre": {
+          "usages": 998,
+          "speakers": 127
+        },
+        "F2|con|post": {
+          "usages": 937,
+          "speakers": 88
+        },
+        "F2|dem|post": {
+          "usages": 1368,
+          "speakers": 151
+        }
+      }
+    },
+    {
+      "term": "성장",
+      "group": "identity",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 779,
+          "speakers": 108
+        },
+        "F1|dem|pre": {
+          "usages": 812,
+          "speakers": 96
+        },
+        "F1|con|post": {
+          "usages": 1200,
+          "speakers": 86
+        },
+        "F1|dem|post": {
+          "usages": 1281,
+          "speakers": 93
+        },
+        "F2|con|pre": {
+          "usages": 611,
+          "speakers": 76
+        },
+        "F2|dem|pre": {
+          "usages": 856,
+          "speakers": 129
+        },
+        "F2|con|post": {
+          "usages": 513,
+          "speakers": 90
+        },
+        "F2|dem|post": {
+          "usages": 867,
+          "speakers": 132
+        }
+      }
+    },
+    {
+      "term": "개혁",
+      "group": "identity",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 912,
+          "speakers": 104
+        },
+        "F1|dem|pre": {
+          "usages": 912,
+          "speakers": 98
+        },
+        "F1|con|post": {
+          "usages": 1610,
+          "speakers": 92
+        },
+        "F1|dem|post": {
+          "usages": 1853,
+          "speakers": 106
+        },
+        "F2|con|pre": {
+          "usages": 509,
+          "speakers": 72
+        },
+        "F2|dem|pre": {
+          "usages": 910,
+          "speakers": 123
+        },
+        "F2|con|post": {
+          "usages": 873,
+          "speakers": 95
+        },
+        "F2|dem|post": {
+          "usages": 1067,
+          "speakers": 126
+        }
+      }
+    },
+    {
+      "term": "노동",
+      "group": "identity",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 687,
+          "speakers": 72
+        },
+        "F1|dem|pre": {
+          "usages": 1134,
+          "speakers": 91
+        },
+        "F1|con|post": {
+          "usages": 924,
+          "speakers": 88
+        },
+        "F1|dem|post": {
+          "usages": 1450,
+          "speakers": 88
+        },
+        "F2|con|pre": {
+          "usages": 477,
+          "speakers": 51
+        },
+        "F2|dem|pre": {
+          "usages": 1010,
+          "speakers": 104
+        },
+        "F2|con|post": {
+          "usages": 722,
+          "speakers": 69
+        },
+        "F2|dem|post": {
+          "usages": 1596,
+          "speakers": 111
+        }
+      }
+    },
+    {
+      "term": "인권",
+      "group": "identity",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 753,
+          "speakers": 66
+        },
+        "F1|dem|pre": {
+          "usages": 929,
+          "speakers": 82
+        },
+        "F1|con|post": {
+          "usages": 960,
+          "speakers": 86
+        },
+        "F1|dem|post": {
+          "usages": 915,
+          "speakers": 78
+        },
+        "F2|con|pre": {
+          "usages": 1358,
+          "speakers": 69
+        },
+        "F2|dem|pre": {
+          "usages": 1667,
+          "speakers": 111
+        },
+        "F2|con|post": {
+          "usages": 822,
+          "speakers": 74
+        },
+        "F2|dem|post": {
+          "usages": 1104,
+          "speakers": 103
+        }
+      }
+    },
+    {
+      "term": "평등",
+      "group": "identity",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 100,
+          "speakers": 45
+        },
+        "F1|dem|pre": {
+          "usages": 223,
+          "speakers": 46
+        },
+        "F1|con|post": {
+          "usages": 236,
+          "speakers": 46
+        },
+        "F1|dem|post": {
+          "usages": 195,
+          "speakers": 46
+        },
+        "F2|con|pre": {
+          "usages": 172,
+          "speakers": 40
+        },
+        "F2|dem|pre": {
+          "usages": 176,
+          "speakers": 58
+        },
+        "F2|con|post": {
+          "usages": 145,
+          "speakers": 44
+        },
+        "F2|dem|post": {
+          "usages": 329,
+          "speakers": 67
+        }
+      }
+    },
+    {
+      "term": "분배",
+      "group": "identity",
+      "core": false,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 70,
+          "speakers": 26
+        },
+        "F1|dem|pre": {
+          "usages": 86,
+          "speakers": 33
+        },
+        "F1|con|post": {
+          "usages": 77,
+          "speakers": 28
+        },
+        "F1|dem|post": {
+          "usages": 103,
+          "speakers": 41
+        },
+        "F2|con|pre": {
+          "usages": 71,
+          "speakers": 27
+        },
+        "F2|dem|pre": {
+          "usages": 52,
+          "speakers": 32
+        },
+        "F2|con|post": {
+          "usages": 72,
+          "speakers": 28
+        },
+        "F2|dem|post": {
+          "usages": 75,
+          "speakers": 36
+        }
+      }
+    },
+    {
+      "term": "규제",
+      "group": "identity",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 1637,
+          "speakers": 109
+        },
+        "F1|dem|pre": {
+          "usages": 1543,
+          "speakers": 109
+        },
+        "F1|con|post": {
+          "usages": 2001,
+          "speakers": 100
+        },
+        "F1|dem|post": {
+          "usages": 1402,
+          "speakers": 100
+        },
+        "F2|con|pre": {
+          "usages": 877,
+          "speakers": 95
+        },
+        "F2|dem|pre": {
+          "usages": 1329,
+          "speakers": 144
+        },
+        "F2|con|post": {
+          "usages": 1176,
+          "speakers": 102
+        },
+        "F2|dem|post": {
+          "usages": 2230,
+          "speakers": 153
+        }
+      }
+    },
+    {
+      "term": "민주주의",
+      "group": "identity",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 173,
+          "speakers": 53
+        },
+        "F1|dem|pre": {
+          "usages": 350,
+          "speakers": 77
+        },
+        "F1|con|post": {
+          "usages": 440,
+          "speakers": 82
+        },
+        "F1|dem|post": {
+          "usages": 445,
+          "speakers": 78
+        },
+        "F2|con|pre": {
+          "usages": 262,
+          "speakers": 60
+        },
+        "F2|dem|pre": {
+          "usages": 345,
+          "speakers": 77
+        },
+        "F2|con|post": {
+          "usages": 374,
+          "speakers": 69
+        },
+        "F2|dem|post": {
+          "usages": 465,
+          "speakers": 96
+        }
+      }
+    },
+    {
+      "term": "안보",
+      "group": "identity_security",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 819,
+          "speakers": 87
+        },
+        "F1|dem|pre": {
+          "usages": 838,
+          "speakers": 94
+        },
+        "F1|con|post": {
+          "usages": 1214,
+          "speakers": 94
+        },
+        "F1|dem|post": {
+          "usages": 624,
+          "speakers": 80
+        },
+        "F2|con|pre": {
+          "usages": 436,
+          "speakers": 57
+        },
+        "F2|dem|pre": {
+          "usages": 661,
+          "speakers": 79
+        },
+        "F2|con|post": {
+          "usages": 825,
+          "speakers": 89
+        },
+        "F2|dem|post": {
+          "usages": 1171,
+          "speakers": 132
+        }
+      }
+    },
+    {
+      "term": "평화",
+      "group": "identity_security",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 215,
+          "speakers": 58
+        },
+        "F1|dem|pre": {
+          "usages": 455,
+          "speakers": 72
+        },
+        "F1|con|post": {
+          "usages": 465,
+          "speakers": 61
+        },
+        "F1|dem|post": {
+          "usages": 712,
+          "speakers": 67
+        },
+        "F2|con|pre": {
+          "usages": 303,
+          "speakers": 44
+        },
+        "F2|dem|pre": {
+          "usages": 510,
+          "speakers": 63
+        },
+        "F2|con|post": {
+          "usages": 272,
+          "speakers": 57
+        },
+        "F2|dem|post": {
+          "usages": 379,
+          "speakers": 76
+        }
+      }
+    },
+    {
+      "term": "동맹",
+      "group": "identity_security",
+      "core": false,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 135,
+          "speakers": 33
+        },
+        "F1|dem|pre": {
+          "usages": 98,
+          "speakers": 32
+        },
+        "F1|con|post": {
+          "usages": 468,
+          "speakers": 48
+        },
+        "F1|dem|post": {
+          "usages": 246,
+          "speakers": 41
+        },
+        "F2|con|pre": {
+          "usages": 183,
+          "speakers": 22
+        },
+        "F2|dem|pre": {
+          "usages": 216,
+          "speakers": 35
+        },
+        "F2|con|post": {
+          "usages": 191,
+          "speakers": 37
+        },
+        "F2|dem|post": {
+          "usages": 361,
+          "speakers": 59
+        }
+      }
+    },
+    {
+      "term": "국방",
+      "group": "identity_security",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 481,
+          "speakers": 61
+        },
+        "F1|dem|pre": {
+          "usages": 503,
+          "speakers": 60
+        },
+        "F1|con|post": {
+          "usages": 566,
+          "speakers": 58
+        },
+        "F1|dem|post": {
+          "usages": 476,
+          "speakers": 58
+        },
+        "F2|con|pre": {
+          "usages": 395,
+          "speakers": 39
+        },
+        "F2|dem|pre": {
+          "usages": 752,
+          "speakers": 69
+        },
+        "F2|con|post": {
+          "usages": 456,
+          "speakers": 52
+        },
+        "F2|dem|post": {
+          "usages": 690,
+          "speakers": 77
+        }
+      }
+    },
+    {
+      "term": "북한",
+      "group": "identity_security",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 2914,
+          "speakers": 102
+        },
+        "F1|dem|pre": {
+          "usages": 2644,
+          "speakers": 96
+        },
+        "F1|con|post": {
+          "usages": 4227,
+          "speakers": 107
+        },
+        "F1|dem|post": {
+          "usages": 2246,
+          "speakers": 97
+        },
+        "F2|con|pre": {
+          "usages": 2420,
+          "speakers": 72
+        },
+        "F2|dem|pre": {
+          "usages": 924,
+          "speakers": 69
+        },
+        "F2|con|post": {
+          "usages": 2653,
+          "speakers": 79
+        },
+        "F2|dem|post": {
+          "usages": 1389,
+          "speakers": 96
+        }
+      }
+    },
+    {
+      "term": "도발",
+      "group": "identity_security",
+      "core": false,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 259,
+          "speakers": 45
+        },
+        "F1|dem|pre": {
+          "usages": 153,
+          "speakers": 35
+        },
+        "F1|con|post": {
+          "usages": 346,
+          "speakers": 50
+        },
+        "F1|dem|post": {
+          "usages": 153,
+          "speakers": 30
+        },
+        "F2|con|pre": {
+          "usages": 172,
+          "speakers": 21
+        },
+        "F2|dem|pre": {
+          "usages": 88,
+          "speakers": 30
+        },
+        "F2|con|post": {
+          "usages": 253,
+          "speakers": 41
+        },
+        "F2|dem|post": {
+          "usages": 271,
+          "speakers": 46
+        }
+      }
+    },
+    {
+      "term": "예산",
+      "group": "control",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 9523,
+          "speakers": 129
+        },
+        "F1|dem|pre": {
+          "usages": 12716,
+          "speakers": 122
+        },
+        "F1|con|post": {
+          "usages": 10186,
+          "speakers": 115
+        },
+        "F1|dem|post": {
+          "usages": 8598,
+          "speakers": 117
+        },
+        "F2|con|pre": {
+          "usages": 7291,
+          "speakers": 104
+        },
+        "F2|dem|pre": {
+          "usages": 8188,
+          "speakers": 167
+        },
+        "F2|con|post": {
+          "usages": 6534,
+          "speakers": 111
+        },
+        "F2|dem|post": {
+          "usages": 13343,
+          "speakers": 170
+        }
+      }
+    },
+    {
+      "term": "도로",
+      "group": "control",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 1025,
+          "speakers": 80
+        },
+        "F1|dem|pre": {
+          "usages": 917,
+          "speakers": 77
+        },
+        "F1|con|post": {
+          "usages": 852,
+          "speakers": 83
+        },
+        "F1|dem|post": {
+          "usages": 847,
+          "speakers": 70
+        },
+        "F2|con|pre": {
+          "usages": 371,
+          "speakers": 59
+        },
+        "F2|dem|pre": {
+          "usages": 635,
+          "speakers": 92
+        },
+        "F2|con|post": {
+          "usages": 732,
+          "speakers": 68
+        },
+        "F2|dem|post": {
+          "usages": 984,
+          "speakers": 95
+        }
+      }
+    },
+    {
+      "term": "교육",
+      "group": "control",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 3403,
+          "speakers": 119
+        },
+        "F1|dem|pre": {
+          "usages": 3669,
+          "speakers": 119
+        },
+        "F1|con|post": {
+          "usages": 3142,
+          "speakers": 112
+        },
+        "F1|dem|post": {
+          "usages": 3089,
+          "speakers": 112
+        },
+        "F2|con|pre": {
+          "usages": 1990,
+          "speakers": 95
+        },
+        "F2|dem|pre": {
+          "usages": 4144,
+          "speakers": 156
+        },
+        "F2|con|post": {
+          "usages": 3247,
+          "speakers": 101
+        },
+        "F2|dem|post": {
+          "usages": 4858,
+          "speakers": 160
+        }
+      }
+    },
+    {
+      "term": "통계",
+      "group": "control",
+      "core": true,
+      "cells": {
+        "F1|con|pre": {
+          "usages": 916,
+          "speakers": 107
+        },
+        "F1|dem|pre": {
+          "usages": 1018,
+          "speakers": 107
+        },
+        "F1|con|post": {
+          "usages": 794,
+          "speakers": 89
+        },
+        "F1|dem|post": {
+          "usages": 1096,
+          "speakers": 102
+        },
+        "F2|con|pre": {
+          "usages": 940,
+          "speakers": 83
+        },
+        "F2|dem|pre": {
+          "usages": 1078,
+          "speakers": 131
+        },
+        "F2|con|post": {
+          "usages": 944,
+          "speakers": 89
+        },
+        "F2|dem|post": {
+          "usages": 1268,
+          "speakers": 139
+        }
+      }
+    },
+    {
+      "term": "대상",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "사례",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "기존",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "대부분",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "개정안",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "찬성",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "형태",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "시기",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "외국",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "기사",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "등급",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "해수부",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "특혜",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "미만",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "문건",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "해경",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "결의안",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "특성",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "위주",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "장소",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "모델",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "모양",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "단서",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "언론사",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "효력",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "결의",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "무효",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "신뢰도",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "사무처",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    },
+    {
+      "term": "지난주",
+      "group": "random",
+      "core": false,
+      "cells": {}
+    }
+  ]
+}
