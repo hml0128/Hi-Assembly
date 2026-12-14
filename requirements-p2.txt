@@ -1,0 +1,6 @@
+# Python 3.11, exact versions used for the P2 comparison
+-r requirements.txt
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.0
+threadpoolctl==3.6.0

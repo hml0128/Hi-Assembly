@@ -34,9 +34,10 @@
 
 ## 실행과 검증
 
-Python 3.11과 루트 `requirements.txt` 환경을 사용한다. [회의록 준비](INJECTION_CHECK.md)의 수집 단계와 `full_corpus.py`, `audit_corpus.py`까지 실행한 뒤 시작한다. 이 비교에는 언어모델의 가중치나 GPU가 필요하지 않다. 자료가 이미 있는 경우 아래 명령만으로 2017년 분석을 재현할 수 있다.
+Python 3.11과 루트 `requirements-p2.txt` 환경을 사용한다. [회의록 준비](INJECTION_CHECK.md)의 수집 단계와 `full_corpus.py`, `audit_corpus.py`까지 실행한 뒤 시작한다. 이 비교에는 언어모델의 가중치나 GPU가 필요하지 않다. 자료가 이미 있는 경우 아래 명령만으로 2017년 분석을 재현할 수 있다.
 
 ```powershell
+python -m pip install -r requirements-p2.txt
 python scripts/p3_compare/p2_run.py --workers 4
 python -m pytest tests -k p2_ -q
 ```

@@ -16,12 +16,27 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT))
 from scripts.p3_compare.injection_corpus import records, save
 from scripts.p3_compare.p2_source import DATES, prepare, read, workdir, digest, keep_awake, single_instance
-from scripts.p3_compare.p2_contexts import SPEC, PARTIES, materialize
+from scripts.p3_compare.p2_contexts import SPEC, PARTIES, materialize, KIWI_VERSION
 from scripts.p3_compare.p2_model import fit_word, FOLDS, MIN_ACCURACY
 from scripts.p3_compare.p2_report import render
 
 GROUPS = ("status","identity","identity_security")
 ACTING = ("2016-12-09","2017-05-10")
+
+
+def environment():
+    packages=("kiwipiepy","kiwipiepy_model","numpy","scipy","scikit-learn","threadpoolctl")
+    current={name:version(name) for name in packages}
+    if (current["kiwipiepy"],current["kiwipiepy_model"])!=(KIWI_VERSION,"0.25.0"):
+        raise ValueError("Use the same Kiwi versions even when loading cached sentences")
+    return current
+
+
+def check_final(f1,plan,versions):
+    if f1.get("flip")!="F1" or f1.get("protocol")!=plan:
+        raise ValueError("Freeze and check F1 with this implementation first")
+    if f1.get("versions")!=versions:
+        raise ValueError("Version mismatch with the F1 report. Check requirements-p2.txt")
 
 
 def variants(flip):
@@ -128,8 +143,7 @@ def protocol():
 
 
 def lock_test(out,work,plan,f1):
-    if f1["flip"]!="F1" or f1["protocol"]!=plan:
-        raise ValueError("Freeze and check F1 with this implementation first")
+    check_final(f1,plan,environment())
     if (out/"summary.json").exists():
         raise FileExistsError("F2 already evaluated")
     with (work/"evaluation_started.json").open("x",encoding="utf-8") as f:
@@ -155,13 +169,13 @@ def run(flip,workers):
     out=ROOT/"results"/f"p2_{flip.lower()}"
     work.mkdir(parents=True,exist_ok=True)
     plan=protocol()
+    versions=environment()
     with single_instance(work/".analysis.lock"):
         if flip=="F2":
             f1=read(ROOT/"results/p2_f1/summary.json")
             if (work/"evaluation_started.json").exists() or (out/"summary.json").exists():
                 raise FileExistsError("F2 already started. Use saved outputs.")
-            if f1.get("protocol")!=plan:
-                raise ValueError("Not the frozen F1 implementation")
+            check_final(f1,plan,versions)
         source=prepare(flip)
         paths=materialize(flip,source,workers)
         spec=read(SPEC)
@@ -180,8 +194,7 @@ def run(flip,workers):
         summary=dict(flip=flip,year=int(DATES[flip][2][:4]),team_commit=spec["source"],protocol=plan,
                      meeting_manifest=source["manifest"],meetings=source["meetings"],missing=source["missing"],
                      turns=source["counts"],windows=audit["counts"],checked_cells=audit["checked_cells"],
-                     versions={lib:version(lib) for lib in ("kiwipiepy","kiwipiepy_model","numpy",
-                                                            "scipy","scikit-learn")},
+                     versions=versions,
                      gate=MIN_ACCURACY,folds=FOLDS,rows=rows,tests=tests)
         write_results(out,summary)
         print("Saved",out,tests[0],flush=True)

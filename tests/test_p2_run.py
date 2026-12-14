@@ -109,11 +109,20 @@ def test_fisher_excludes_controls_and_failed_items():
 
 
 def test_f2_run_marker_is_exclusive_and_persistent(tmp_path):
+    f1=dict(flip="F1",protocol="a",versions=run.environment())
     with pytest.raises(ValueError):
-        run.lock_test(tmp_path,tmp_path,"b",dict(flip="F1",protocol="a"))
-    run.lock_test(tmp_path,tmp_path,"a",dict(flip="F1",protocol="a"))
+        run.lock_test(tmp_path,tmp_path,"b",f1)
+    with pytest.raises(ValueError,match="Version mismatch"):
+        run.lock_test(tmp_path,tmp_path,"a",dict(f1,versions={"scikit-learn":"different"}))
+    run.lock_test(tmp_path,tmp_path,"a",f1)
     with pytest.raises(FileExistsError):
-        run.lock_test(tmp_path,tmp_path,"a",dict(flip="F1",protocol="a"))
+        run.lock_test(tmp_path,tmp_path,"a",f1)
+
+
+def test_kiwi_version_check_even_on_cache_hit(monkeypatch):
+    monkeypatch.setattr(run,"version",lambda _: "unknown")
+    with pytest.raises(ValueError,match="Kiwi"):
+        run.environment()
 
 
 @pytest.mark.parametrize(("flip","year"),[("F1",2017),("F2",2022)])
