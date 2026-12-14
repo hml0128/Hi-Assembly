@@ -2,6 +2,8 @@
 
 2026년 12월 14일 · Hi-Assembly · ‘책임’ 보조 실험
 
+> 여러 단어를 같은 기준으로 비교한 [2017년 P2 결과](p2_f1/README.md)도 공개했다. 아래 단일 단어 실험과는 문맥 범위, 화자 분리 방식과 평가 지표가 다르다.
+
 **[그래프와 결과 ZIP 내려받기](Hi-Assembly-results.zip)**
 
 GitHub에서는 ZIP 파일의 다운로드 버튼을 누르고 압축을 푼다. [실제 발언 비교표](full_responsibility/report.html)와 [합성 실험 비교표](injection_full/report.html)는 각각 브라우저에서 열면 인터넷 연결 없이 작동한다. 아래에 핵심 수치를 정리했다.

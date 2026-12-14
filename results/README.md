@@ -1,5 +1,11 @@
 # results/ — 국회 프로젝트 실험 결과
 
+## 2017년 정권 교체와 진영 분류
+
+[P2 비교 결과와 해석](p2_f1/README.md) · [오프라인 보고서와 표](p2_f1/P2-F1-results.zip) · [실험 설계](../docs/P2_COMPARISON.md)
+
+23개 개념어 중 교체 전 기준을 넘은 16개를 비교했다. 교체 후 진영 분류 정확도가 50% 미만인 단어는 지위어 4개 중 0개, 정체성어 12개 중 1개였다.
+
 ## ‘책임’ 보조 실험
 
 [결과 요약](ASSEMBLY_FINDINGS.md) · [그래프와 집계 ZIP](Hi-Assembly-results.zip) · [실제 발언 분석](full_responsibility/README.md) · [합성 실험](injection_full/README.md) · [재현 방법](../docs/INJECTION_CHECK.md)
