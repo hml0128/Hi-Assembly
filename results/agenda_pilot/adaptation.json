@@ -1,0 +1,55 @@
+{
+  "conf": "40793",
+  "year": 2016,
+  "pilot_overlap": {
+    "2017": false,
+    "2022": false
+  },
+  "excluded_term": "책임",
+  "min_chars": 100,
+  "masked_party_and_status": true,
+  "eligible_speeches": 393,
+  "train": {
+    "speeches": 256,
+    "tokens": 21423,
+    "masked_tokens": 3249
+  },
+  "holdout": {
+    "speeches": 64,
+    "tokens": 5253,
+    "masked_tokens": 816
+  },
+  "seed": 170510,
+  "holdout_mask_seed": 170511,
+  "fixed_holdout_mask": true,
+  "max_length": 96,
+  "mask_probability": 0.15,
+  "minimum_targets_per_speech": 1,
+  "mask_random_keep": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "batch_size": 4,
+  "micro_batch_size": 1,
+  "epochs": 1,
+  "optimizer_steps": 64,
+  "optimizer": "Adafactor",
+  "learning_rate": 2e-05,
+  "scale_parameter": false,
+  "relative_step": false,
+  "warmup_init": false,
+  "trainable_parameters": 110651648,
+  "device": "cuda",
+  "threads": 5,
+  "dtype": "float32",
+  "allocated_peak_mib": 1149.92,
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.3",
+  "base_model": "klue-roberta-base",
+  "adapted_model": "klue-roberta-assembly-mini",
+  "train_loss": 3.001523655752983,
+  "holdout_loss_before": 6.282038929707864,
+  "holdout_loss_after": 2.5121637516308066,
+  "elapsed_seconds": 77.84
+}

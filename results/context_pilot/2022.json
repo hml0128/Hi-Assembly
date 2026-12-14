@@ -1,0 +1,1788 @@
+{
+  "metadata": {
+    "year": 2022,
+    "speech_sha256": "9bf69f38e2b68a7839da415ab067dfa9b6e7c8d1797ddd615d2f5babac43c8e9",
+    "speeches": {
+      "pre": {
+        "democratic": 15870,
+        "conservative": 11866
+      },
+      "post": {
+        "democratic": 22247,
+        "conservative": 11049
+      }
+    },
+    "terms": [
+      "공정",
+      "책임",
+      "예산"
+    ],
+    "window": 12,
+    "cues": [
+      "거부",
+      "규탄",
+      "그러나",
+      "그렇지만",
+      "그르다",
+      "긍정",
+      "나쁘다",
+      "더라도/EC",
+      "동의",
+      "말다",
+      "못/MAG",
+      "못하다",
+      "미흡",
+      "미흡하다",
+      "반대",
+      "반박",
+      "반발",
+      "부당",
+      "부당하다",
+      "부인",
+      "부적절",
+      "부적절하다",
+      "부정",
+      "불가",
+      "불가능",
+      "불가능하다",
+      "불합리",
+      "불합리하다",
+      "비난",
+      "비판",
+      "수용",
+      "아니다",
+      "아니하다",
+      "안/MAG",
+      "안되다",
+      "않다",
+      "없다",
+      "옳다",
+      "우려",
+      "유감",
+      "이의",
+      "인정",
+      "잘못",
+      "잘못되다",
+      "적절",
+      "적절하다",
+      "좋다",
+      "지만/EC",
+      "지지",
+      "찬사",
+      "찬성",
+      "타당",
+      "타당하다",
+      "하지만",
+      "환영"
+    ],
+    "versions": {
+      "kiwipiepy": "0.25.1",
+      "kiwipiepy_model": "0.25.0",
+      "numpy": "2.4.6",
+      "scikit-learn": "1.9.0"
+    },
+    "seconds_prepare": 400.42,
+    "selected_meetings": 116,
+    "parsed_meetings": 116,
+    "unavailable": [],
+    "parsed_speeches": 117287,
+    "fairness_screen": {
+      "removed_speeches": 7,
+      "removed_mentions": 7
+    }
+  },
+  "seed": 170510,
+  "bootstrap": 1000,
+  "terms": {
+    "공정": {
+      "cells": {
+        "pre": {
+          "democratic": {
+            "exposures": 15870,
+            "speeches": 93,
+            "mentions": 117,
+            "speakers": 45,
+            "meetings": 33,
+            "speeches_with_cues": 49,
+            "mentions_per_1000_speeches": 7.3724007561436675
+          },
+          "conservative": {
+            "exposures": 11866,
+            "speeches": 141,
+            "mentions": 202,
+            "speakers": 51,
+            "meetings": 38,
+            "speeches_with_cues": 77,
+            "mentions_per_1000_speeches": 17.02342828248778
+          }
+        },
+        "post": {
+          "democratic": {
+            "exposures": 22247,
+            "speeches": 106,
+            "mentions": 147,
+            "speakers": 58,
+            "meetings": 31,
+            "speeches_with_cues": 45,
+            "mentions_per_1000_speeches": 6.607632489773902
+          },
+          "conservative": {
+            "exposures": 11049,
+            "speeches": 103,
+            "mentions": 130,
+            "speakers": 47,
+            "meetings": 32,
+            "speeches_with_cues": 48,
+            "mentions_per_1000_speeches": 11.765770657978097
+          }
+        }
+      },
+      "provisional_gate": true,
+      "excluded_cross_camp_speakers": 0,
+      "models": {
+        "majority": {
+          "pre_unseen": {
+            "speeches": 234,
+            "speakers": 96,
+            "democratic": 45,
+            "conservative": 51,
+            "auc": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ],
+            "accuracy": 0.53125,
+            "balanced_accuracy": 0.5,
+            "meetings_both_camps": 27,
+            "within_meeting_auc": 0.5
+          },
+          "post_unseen": {
+            "speeches": 209,
+            "speakers": 105,
+            "democratic": 58,
+            "conservative": 47,
+            "auc": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ],
+            "accuracy": 0.44761904761904764,
+            "balanced_accuracy": 0.5,
+            "meetings_both_camps": 27,
+            "within_meeting_auc": 0.5
+          },
+          "post_returning": {
+            "speeches": 91,
+            "speakers": 45,
+            "democratic": 19,
+            "conservative": 26,
+            "auc": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ],
+            "accuracy": 0.5777777777777777,
+            "balanced_accuracy": 0.5,
+            "meetings_both_camps": 13,
+            "within_meeting_auc": 0.5
+          }
+        },
+        "frequency": {
+          "pre_unseen": {
+            "speeches": 234,
+            "speakers": 96,
+            "democratic": 45,
+            "conservative": 51,
+            "auc": 0.4501089324618736,
+            "ci95": [
+              0.3350653594771242,
+              0.560359477124183
+            ],
+            "accuracy": 0.4791666666666667,
+            "balanced_accuracy": 0.4666666666666667,
+            "meetings_both_camps": 27,
+            "within_meeting_auc": 0.4133539094650206
+          },
+          "post_unseen": {
+            "speeches": 209,
+            "speakers": 105,
+            "democratic": 58,
+            "conservative": 47,
+            "auc": 0.5429200293470287,
+            "ci95": [
+              0.43394167278063095,
+              0.6552182685253117
+            ],
+            "accuracy": 0.5333333333333333,
+            "balanced_accuracy": 0.5392516507703595,
+            "meetings_both_camps": 27,
+            "within_meeting_auc": 0.5175862937767699
+          },
+          "post_returning": {
+            "speeches": 91,
+            "speakers": 45,
+            "democratic": 19,
+            "conservative": 26,
+            "auc": 0.5273279352226721,
+            "ci95": [
+              0.35819838056680164,
+              0.7045040485829959
+            ],
+            "accuracy": 0.6,
+            "balanced_accuracy": 0.590080971659919,
+            "meetings_both_camps": 13,
+            "within_meeting_auc": 0.35128205128205126
+          }
+        },
+        "logit": {
+          "pre_unseen": {
+            "speeches": 234,
+            "speakers": 96,
+            "democratic": 45,
+            "conservative": 51,
+            "auc": 0.5311546840958606,
+            "ci95": [
+              0.4178649237472767,
+              0.6448910675381263
+            ],
+            "accuracy": 0.5520833333333334,
+            "balanced_accuracy": 0.5444444444444444,
+            "meetings_both_camps": 27,
+            "within_meeting_auc": 0.5263786008230452
+          },
+          "post_unseen": {
+            "speeches": 209,
+            "speakers": 105,
+            "democratic": 58,
+            "conservative": 47,
+            "auc": 0.5381511371973587,
+            "ci95": [
+              0.4372707263389582,
+              0.6449101247248716
+            ],
+            "accuracy": 0.5238095238095238,
+            "balanced_accuracy": 0.5467718268525312,
+            "meetings_both_camps": 27,
+            "within_meeting_auc": 0.5714726631393297
+          },
+          "post_returning": {
+            "speeches": 91,
+            "speakers": 45,
+            "democratic": 19,
+            "conservative": 26,
+            "auc": 0.5526315789473685,
+            "ci95": [
+              0.37849190283400813,
+              0.7348178137651822
+            ],
+            "accuracy": 0.6222222222222222,
+            "balanced_accuracy": 0.5951417004048583,
+            "meetings_both_camps": 13,
+            "within_meeting_auc": 0.7623931623931625
+          }
+        },
+        "svm": {
+          "pre_unseen": {
+            "speeches": 234,
+            "speakers": 96,
+            "democratic": 45,
+            "conservative": 51,
+            "auc": 0.493681917211329,
+            "ci95": [
+              0.3838562091503268,
+              0.6083006535947713
+            ],
+            "accuracy": 0.4791666666666667,
+            "balanced_accuracy": 0.469281045751634,
+            "meetings_both_camps": 27,
+            "within_meeting_auc": 0.48975308641975307
+          },
+          "post_unseen": {
+            "speeches": 209,
+            "speakers": 105,
+            "democratic": 58,
+            "conservative": 47,
+            "auc": 0.524578136463683,
+            "ci95": [
+              0.4255227439471754,
+              0.6324376375641967
+            ],
+            "accuracy": 0.5142857142857142,
+            "balanced_accuracy": 0.5381511371973587,
+            "meetings_both_camps": 27,
+            "within_meeting_auc": 0.5499391114470479
+          },
+          "post_returning": {
+            "speeches": 91,
+            "speakers": 45,
+            "democratic": 19,
+            "conservative": 26,
+            "auc": 0.5020242914979758,
+            "ci95": [
+              0.34615384615384615,
+              0.6842611336032388
+            ],
+            "accuracy": 0.5333333333333333,
+            "balanced_accuracy": 0.5182186234817814,
+            "meetings_both_camps": 13,
+            "within_meeting_auc": 0.5401709401709401
+          }
+        },
+        "cues": {
+          "pre_unseen": {
+            "speeches": 234,
+            "speakers": 96,
+            "democratic": 45,
+            "conservative": 51,
+            "auc": 0.543355119825708,
+            "ci95": [
+              0.4285130718954248,
+              0.6568899782135076
+            ],
+            "accuracy": 0.5416666666666666,
+            "balanced_accuracy": 0.5490196078431373,
+            "meetings_both_camps": 27,
+            "within_meeting_auc": 0.5185699588477366
+          },
+          "post_unseen": {
+            "speeches": 209,
+            "speakers": 105,
+            "democratic": 58,
+            "conservative": 47,
+            "auc": 0.5198092443140132,
+            "ci95": [
+              0.409024211298606,
+              0.6260454878943507
+            ],
+            "accuracy": 0.5904761904761905,
+            "balanced_accuracy": 0.5627292736610419,
+            "meetings_both_camps": 27,
+            "within_meeting_auc": 0.6035546317292348
+          },
+          "post_returning": {
+            "speeches": 91,
+            "speakers": 45,
+            "democratic": 19,
+            "conservative": 26,
+            "auc": 0.5080971659919029,
+            "ci95": [
+              0.3259109311740891,
+              0.6740890688259109
+            ],
+            "accuracy": 0.5555555555555556,
+            "balanced_accuracy": 0.5941295546558705,
+            "meetings_both_camps": 13,
+            "within_meeting_auc": 0.541025641025641
+          }
+        },
+        "without_cues": {
+          "pre_unseen": {
+            "speeches": 234,
+            "speakers": 96,
+            "democratic": 45,
+            "conservative": 51,
+            "auc": 0.5407407407407407,
+            "ci95": [
+              0.42440087145969496,
+              0.6522875816993464
+            ],
+            "accuracy": 0.5520833333333334,
+            "balanced_accuracy": 0.5431372549019609,
+            "meetings_both_camps": 27,
+            "within_meeting_auc": 0.5368724279835391
+          },
+          "post_unseen": {
+            "speeches": 209,
+            "speakers": 105,
+            "democratic": 58,
+            "conservative": 47,
+            "auc": 0.528613352898019,
+            "ci95": [
+              0.4313646368305209,
+              0.640498899486427
+            ],
+            "accuracy": 0.49523809523809526,
+            "balanced_accuracy": 0.5188921496698459,
+            "meetings_both_camps": 27,
+            "within_meeting_auc": 0.5807319223985891
+          },
+          "post_returning": {
+            "speeches": 91,
+            "speakers": 45,
+            "democratic": 19,
+            "conservative": 26,
+            "auc": 0.5303643724696356,
+            "ci95": [
+              0.3643724696356275,
+              0.708502024291498
+            ],
+            "accuracy": 0.5555555555555556,
+            "balanced_accuracy": 0.5374493927125505,
+            "meetings_both_camps": 13,
+            "within_meeting_auc": 0.7777777777777778
+          }
+        },
+        "matched_target": {
+          "pre_unseen": {
+            "speeches": 223,
+            "speakers": 95,
+            "democratic": 44,
+            "conservative": 51,
+            "auc": 0.5329768270944741,
+            "ci95": [
+              0.41483957219251333,
+              0.6421680035650624
+            ],
+            "accuracy": 0.49473684210526314,
+            "balanced_accuracy": 0.482620320855615,
+            "meetings_both_camps": 25,
+            "within_meeting_auc": 0.5032666666666666
+          },
+          "post_unseen": {
+            "speeches": 198,
+            "speakers": 101,
+            "democratic": 57,
+            "conservative": 44,
+            "auc": 0.5522328548644337,
+            "ci95": [
+              0.44135765550239237,
+              0.6687001594896331
+            ],
+            "accuracy": 0.48514851485148514,
+            "balanced_accuracy": 0.5101674641148326,
+            "meetings_both_camps": 26,
+            "within_meeting_auc": 0.5803157160300016
+          },
+          "post_returning": {
+            "speeches": 88,
+            "speakers": 44,
+            "democratic": 18,
+            "conservative": 26,
+            "auc": 0.5470085470085471,
+            "ci95": [
+              0.36752136752136755,
+              0.7115918803418804
+            ],
+            "accuracy": 0.6136363636363636,
+            "balanced_accuracy": 0.5876068376068375,
+            "meetings_both_camps": 13,
+            "within_meeting_auc": 0.8162393162393162
+          }
+        },
+        "matched_control": {
+          "pre_unseen": {
+            "speeches": 223,
+            "speakers": 95,
+            "democratic": 44,
+            "conservative": 51,
+            "auc": 0.5320855614973262,
+            "ci95": [
+              0.4148729946524064,
+              0.6475490196078431
+            ],
+            "accuracy": 0.5263157894736842,
+            "balanced_accuracy": 0.5135918003565062,
+            "meetings_both_camps": 25,
+            "within_meeting_auc": 0.4538
+          },
+          "post_unseen": {
+            "speeches": 198,
+            "speakers": 101,
+            "democratic": 57,
+            "conservative": 44,
+            "auc": 0.5019936204146731,
+            "ci95": [
+              0.3914972089314195,
+              0.6108652312599682
+            ],
+            "accuracy": 0.45544554455445546,
+            "balanced_accuracy": 0.4942185007974481,
+            "meetings_both_camps": 26,
+            "within_meeting_auc": 0.5629164486307343
+          },
+          "post_returning": {
+            "speeches": 88,
+            "speakers": 44,
+            "democratic": 18,
+            "conservative": 26,
+            "auc": 0.4786324786324786,
+            "ci95": [
+              0.324732905982906,
+              0.6538461538461539
+            ],
+            "accuracy": 0.5227272727272727,
+            "balanced_accuracy": 0.46794871794871795,
+            "meetings_both_camps": 13,
+            "within_meeting_auc": 0.47692307692307695
+          }
+        }
+      },
+      "contrasts": {
+        "logit_minus_without_cues": {
+          "pre_unseen": {
+            "auc_delta": -0.009586056644880103,
+            "ci95": [
+              -0.03224400871459687,
+              0.009586056644880214
+            ]
+          },
+          "post_unseen": {
+            "auc_delta": 0.009537784299339713,
+            "ci95": [
+              -0.011371973587674224,
+              0.03449192956713128
+            ]
+          },
+          "post_returning": {
+            "auc_delta": 0.022267206477732837,
+            "ci95": [
+              -0.020242914979757054,
+              0.06882591093117407
+            ]
+          }
+        },
+        "logit_minus_cues": {
+          "pre_unseen": {
+            "auc_delta": -0.012200435729847414,
+            "ci95": [
+              -0.15823529411764706,
+              0.12906862745098027
+            ]
+          },
+          "post_unseen": {
+            "auc_delta": 0.018341892883345534,
+            "ci95": [
+              -0.11886005135730009,
+              0.1687637564196625
+            ]
+          },
+          "post_returning": {
+            "auc_delta": 0.04453441295546556,
+            "ci95": [
+              -0.14372469635627527,
+              0.2429655870445344
+            ]
+          }
+        },
+        "matched_target_minus_matched_control": {
+          "pre_unseen": {
+            "auc_delta": 0.0008912655971479166,
+            "ci95": [
+              -0.15953654188948302,
+              0.1507018716577539
+            ]
+          },
+          "post_unseen": {
+            "auc_delta": 0.05023923444976064,
+            "ci95": [
+              -0.08694178628389151,
+              0.1822767145135566
+            ]
+          },
+          "post_returning": {
+            "auc_delta": 0.06837606837606847,
+            "ci95": [
+              -0.14107905982905983,
+              0.2756410256410256
+            ]
+          }
+        }
+      },
+      "matched_speeches": {
+        "pre": 223,
+        "post": 198
+      },
+      "distances": {
+        "all": {
+          "pre": {
+            "conservative": {
+              "speeches": 141,
+              "speakers": 51,
+              "dropped_empty": 0
+            },
+            "democratic": {
+              "speeches": 93,
+              "speakers": 45,
+              "dropped_empty": 0
+            },
+            "prt": 0.39488280067627923,
+            "apd": 0.9780248923141007
+          },
+          "post": {
+            "conservative": {
+              "speeches": 103,
+              "speakers": 47,
+              "dropped_empty": 0
+            },
+            "democratic": {
+              "speeches": 106,
+              "speakers": 58,
+              "dropped_empty": 0
+            },
+            "prt": 0.3583534308515337,
+            "apd": 0.9768729783599208
+          },
+          "signed_cosine": 0.03904657107851221
+        },
+        "without_cues": {
+          "pre": {
+            "conservative": {
+              "speeches": 141,
+              "speakers": 51,
+              "dropped_empty": 0
+            },
+            "democratic": {
+              "speeches": 93,
+              "speakers": 45,
+              "dropped_empty": 0
+            },
+            "prt": 0.40447790745171697,
+            "apd": 0.9787557377007632
+          },
+          "post": {
+            "conservative": {
+              "speeches": 103,
+              "speakers": 47,
+              "dropped_empty": 0
+            },
+            "democratic": {
+              "speeches": 106,
+              "speakers": 58,
+              "dropped_empty": 0
+            },
+            "prt": 0.3677276996417215,
+            "apd": 0.9775818879110226
+          },
+          "signed_cosine": 0.032761269570386206
+        }
+      }
+    },
+    "책임": {
+      "cells": {
+        "pre": {
+          "democratic": {
+            "exposures": 15870,
+            "speeches": 262,
+            "mentions": 357,
+            "speakers": 99,
+            "meetings": 47,
+            "speeches_with_cues": 163,
+            "mentions_per_1000_speeches": 22.495274102079396
+          },
+          "conservative": {
+            "exposures": 11866,
+            "speeches": 200,
+            "mentions": 245,
+            "speakers": 68,
+            "meetings": 47,
+            "speeches_with_cues": 118,
+            "mentions_per_1000_speeches": 20.647227372324288
+          }
+        },
+        "post": {
+          "democratic": {
+            "exposures": 22247,
+            "speeches": 623,
+            "mentions": 1019,
+            "speakers": 110,
+            "meetings": 51,
+            "speeches_with_cues": 413,
+            "mentions_per_1000_speeches": 45.80392861958916
+          },
+          "conservative": {
+            "exposures": 11049,
+            "speeches": 277,
+            "mentions": 388,
+            "speakers": 70,
+            "meetings": 41,
+            "speeches_with_cues": 165,
+            "mentions_per_1000_speeches": 35.11630011765771
+          }
+        }
+      },
+      "provisional_gate": true,
+      "excluded_cross_camp_speakers": 0,
+      "models": {
+        "majority": {
+          "pre_unseen": {
+            "speeches": 462,
+            "speakers": 167,
+            "democratic": 99,
+            "conservative": 68,
+            "auc": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ],
+            "accuracy": 0.592814371257485,
+            "balanced_accuracy": 0.5,
+            "meetings_both_camps": 44,
+            "within_meeting_auc": 0.5
+          },
+          "post_unseen": {
+            "speeches": 900,
+            "speakers": 180,
+            "democratic": 110,
+            "conservative": 70,
+            "auc": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ],
+            "accuracy": 0.6111111111111112,
+            "balanced_accuracy": 0.5,
+            "meetings_both_camps": 39,
+            "within_meeting_auc": 0.5
+          },
+          "post_returning": {
+            "speeches": 586,
+            "speakers": 106,
+            "democratic": 66,
+            "conservative": 40,
+            "auc": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ],
+            "accuracy": 0.6226415094339622,
+            "balanced_accuracy": 0.5,
+            "meetings_both_camps": 32,
+            "within_meeting_auc": 0.5
+          }
+        },
+        "frequency": {
+          "pre_unseen": {
+            "speeches": 462,
+            "speakers": 167,
+            "democratic": 99,
+            "conservative": 68,
+            "auc": 0.594622697563874,
+            "ci95": [
+              0.5007390077243019,
+              0.6858363042186572
+            ],
+            "accuracy": 0.6227544910179641,
+            "balanced_accuracy": 0.5943256090314915,
+            "meetings_both_camps": 44,
+            "within_meeting_auc": 0.5954252344877345
+          },
+          "post_unseen": {
+            "speeches": 900,
+            "speakers": 180,
+            "democratic": 110,
+            "conservative": 70,
+            "auc": 0.3728571428571429,
+            "ci95": [
+              0.2943863636363636,
+              0.4575324675324675
+            ],
+            "accuracy": 0.42777777777777776,
+            "balanced_accuracy": 0.40714285714285714,
+            "meetings_both_camps": 39,
+            "within_meeting_auc": 0.45498496517727294
+          },
+          "post_returning": {
+            "speeches": 586,
+            "speakers": 106,
+            "democratic": 66,
+            "conservative": 40,
+            "auc": 0.3643939393939394,
+            "ci95": [
+              0.2590814393939394,
+              0.4909280303030303
+            ],
+            "accuracy": 0.4056603773584906,
+            "balanced_accuracy": 0.40454545454545454,
+            "meetings_both_camps": 32,
+            "within_meeting_auc": 0.34898584054834053
+          }
+        },
+        "logit": {
+          "pre_unseen": {
+            "speeches": 462,
+            "speakers": 167,
+            "democratic": 99,
+            "conservative": 68,
+            "auc": 0.7005347593582888,
+            "ci95": [
+              0.6226938502673797,
+              0.7768939393939395
+            ],
+            "accuracy": 0.6766467065868264,
+            "balanced_accuracy": 0.6558972073677956,
+            "meetings_both_camps": 44,
+            "within_meeting_auc": 0.6093817640692641
+          },
+          "post_unseen": {
+            "speeches": 900,
+            "speakers": 180,
+            "democratic": 110,
+            "conservative": 70,
+            "auc": 0.4457142857142857,
+            "ci95": [
+              0.36662337662337663,
+              0.5305746753246753
+            ],
+            "accuracy": 0.5,
+            "balanced_accuracy": 0.4844155844155844,
+            "meetings_both_camps": 39,
+            "within_meeting_auc": 0.4591843163958548
+          },
+          "post_returning": {
+            "speeches": 586,
+            "speakers": 106,
+            "democratic": 66,
+            "conservative": 40,
+            "auc": 0.4829545454545454,
+            "ci95": [
+              0.3677651515151515,
+              0.5917045454545454
+            ],
+            "accuracy": 0.5094339622641509,
+            "balanced_accuracy": 0.5223484848484848,
+            "meetings_both_camps": 32,
+            "within_meeting_auc": 0.5415734352453102
+          }
+        },
+        "svm": {
+          "pre_unseen": {
+            "speeches": 462,
+            "speakers": 167,
+            "democratic": 99,
+            "conservative": 68,
+            "auc": 0.6883541295306002,
+            "ci95": [
+              0.6075460487225193,
+              0.7644236482471776
+            ],
+            "accuracy": 0.6766467065868264,
+            "balanced_accuracy": 0.6558972073677956,
+            "meetings_both_camps": 44,
+            "within_meeting_auc": 0.6195616883116883
+          },
+          "post_unseen": {
+            "speeches": 900,
+            "speakers": 180,
+            "democratic": 110,
+            "conservative": 70,
+            "auc": 0.44636363636363635,
+            "ci95": [
+              0.3664707792207792,
+              0.5358474025974025
+            ],
+            "accuracy": 0.4888888888888889,
+            "balanced_accuracy": 0.4727272727272727,
+            "meetings_both_camps": 39,
+            "within_meeting_auc": 0.4655787090402475
+          },
+          "post_returning": {
+            "speeches": 586,
+            "speakers": 106,
+            "democratic": 66,
+            "conservative": 40,
+            "auc": 0.509090909090909,
+            "ci95": [
+              0.39279356060606063,
+              0.6216477272727272
+            ],
+            "accuracy": 0.5,
+            "balanced_accuracy": 0.5,
+            "meetings_both_camps": 32,
+            "within_meeting_auc": 0.5630786661255411
+          }
+        },
+        "cues": {
+          "pre_unseen": {
+            "speeches": 462,
+            "speakers": 167,
+            "democratic": 99,
+            "conservative": 68,
+            "auc": 0.5918003565062389,
+            "ci95": [
+              0.5011103683897802,
+              0.679006981580511
+            ],
+            "accuracy": 0.5868263473053892,
+            "balanced_accuracy": 0.5755347593582887,
+            "meetings_both_camps": 44,
+            "within_meeting_auc": 0.5551113816738815
+          },
+          "post_unseen": {
+            "speeches": 900,
+            "speakers": 180,
+            "democratic": 110,
+            "conservative": 70,
+            "auc": 0.462987012987013,
+            "ci95": [
+              0.37233766233766236,
+              0.5467548701298701
+            ],
+            "accuracy": 0.5,
+            "balanced_accuracy": 0.4818181818181818,
+            "meetings_both_camps": 39,
+            "within_meeting_auc": 0.4771265735688813
+          },
+          "post_returning": {
+            "speeches": 586,
+            "speakers": 106,
+            "democratic": 66,
+            "conservative": 40,
+            "auc": 0.46231060606060603,
+            "ci95": [
+              0.34185132575757576,
+              0.5710748106060606
+            ],
+            "accuracy": 0.5,
+            "balanced_accuracy": 0.47045454545454546,
+            "meetings_both_camps": 32,
+            "within_meeting_auc": 0.45008066152597404
+          }
+        },
+        "without_cues": {
+          "pre_unseen": {
+            "speeches": 462,
+            "speakers": 167,
+            "democratic": 99,
+            "conservative": 68,
+            "auc": 0.6899881164587047,
+            "ci95": [
+              0.6073937908496733,
+              0.7657605466428995
+            ],
+            "accuracy": 0.6646706586826348,
+            "balanced_accuracy": 0.64349376114082,
+            "meetings_both_camps": 44,
+            "within_meeting_auc": 0.5748466810966811
+          },
+          "post_unseen": {
+            "speeches": 900,
+            "speakers": 180,
+            "democratic": 110,
+            "conservative": 70,
+            "auc": 0.4528571428571429,
+            "ci95": [
+              0.3719383116883117,
+              0.5390974025974026
+            ],
+            "accuracy": 0.4888888888888889,
+            "balanced_accuracy": 0.4675324675324675,
+            "meetings_both_camps": 39,
+            "within_meeting_auc": 0.466054582881506
+          },
+          "post_returning": {
+            "speeches": 586,
+            "speakers": 106,
+            "democratic": 66,
+            "conservative": 40,
+            "auc": 0.49356060606060603,
+            "ci95": [
+              0.37839962121212123,
+              0.6064488636363636
+            ],
+            "accuracy": 0.5188679245283019,
+            "balanced_accuracy": 0.5299242424242424,
+            "meetings_both_camps": 32,
+            "within_meeting_auc": 0.558250698953824
+          }
+        },
+        "matched_target": {
+          "pre_unseen": {
+            "speeches": 443,
+            "speakers": 165,
+            "democratic": 99,
+            "conservative": 66,
+            "auc": 0.7104377104377104,
+            "ci95": [
+              0.6352655341291705,
+              0.7875726966636057
+            ],
+            "accuracy": 0.6666666666666666,
+            "balanced_accuracy": 0.6388888888888888,
+            "meetings_both_camps": 43,
+            "within_meeting_auc": 0.5780638612033961
+          },
+          "post_unseen": {
+            "speeches": 858,
+            "speakers": 177,
+            "democratic": 110,
+            "conservative": 67,
+            "auc": 0.4788331071913161,
+            "ci95": [
+              0.3904681139755767,
+              0.5670284938941655
+            ],
+            "accuracy": 0.5310734463276836,
+            "balanced_accuracy": 0.5118724559023067,
+            "meetings_both_camps": 35,
+            "within_meeting_auc": 0.5096176046176045
+          },
+          "post_returning": {
+            "speeches": 556,
+            "speakers": 103,
+            "democratic": 66,
+            "conservative": 37,
+            "auc": 0.5065520065520065,
+            "ci95": [
+              0.3906122031122031,
+              0.6253071253071253
+            ],
+            "accuracy": 0.5242718446601942,
+            "balanced_accuracy": 0.5219082719082719,
+            "meetings_both_camps": 29,
+            "within_meeting_auc": 0.5546959745235608
+          }
+        },
+        "matched_control": {
+          "pre_unseen": {
+            "speeches": 443,
+            "speakers": 165,
+            "democratic": 99,
+            "conservative": 66,
+            "auc": 0.6342209978573614,
+            "ci95": [
+              0.5445362718089991,
+              0.7199265381083563
+            ],
+            "accuracy": 0.6303030303030303,
+            "balanced_accuracy": 0.5984848484848485,
+            "meetings_both_camps": 43,
+            "within_meeting_auc": 0.6149501661129568
+          },
+          "post_unseen": {
+            "speeches": 858,
+            "speakers": 177,
+            "democratic": 110,
+            "conservative": 67,
+            "auc": 0.41153324287652654,
+            "ci95": [
+              0.32833446404341926,
+              0.4957157394843961
+            ],
+            "accuracy": 0.4971751412429379,
+            "balanced_accuracy": 0.47001356852103116,
+            "meetings_both_camps": 35,
+            "within_meeting_auc": 0.47933508554937126
+          },
+          "post_returning": {
+            "speeches": 556,
+            "speakers": 103,
+            "democratic": 66,
+            "conservative": 37,
+            "auc": 0.4062244062244062,
+            "ci95": [
+              0.289486076986077,
+              0.5217444717444717
+            ],
+            "accuracy": 0.46601941747572817,
+            "balanced_accuracy": 0.4408271908271908,
+            "meetings_both_camps": 29,
+            "within_meeting_auc": 0.47999129223267145
+          }
+        }
+      },
+      "contrasts": {
+        "logit_minus_without_cues": {
+          "pre_unseen": {
+            "auc_delta": 0.010546642899584069,
+            "ci95": [
+              -0.011593879976232926,
+              0.03327762923351155
+            ]
+          },
+          "post_unseen": {
+            "auc_delta": -0.0071428571428572285,
+            "ci95": [
+              -0.02701948051948055,
+              0.012211038961038973
+            ]
+          },
+          "post_returning": {
+            "auc_delta": -0.010606060606060619,
+            "ci95": [
+              -0.04394886363636364,
+              0.018958333333333355
+            ]
+          }
+        },
+        "logit_minus_cues": {
+          "pre_unseen": {
+            "auc_delta": 0.10873440285204994,
+            "ci95": [
+              -0.0030581550802139803,
+              0.2121304961378491
+            ]
+          },
+          "post_unseen": {
+            "auc_delta": -0.01727272727272733,
+            "ci95": [
+              -0.11974837662337659,
+              0.09573538961038963
+            ]
+          },
+          "post_returning": {
+            "auc_delta": 0.02064393939393938,
+            "ci95": [
+              -0.1163825757575758,
+              0.17254261363636364
+            ]
+          }
+        },
+        "matched_target_minus_matched_control": {
+          "pre_unseen": {
+            "auc_delta": 0.07621671258034901,
+            "ci95": [
+              -0.04239745944291394,
+              0.1853726660544842
+            ]
+          },
+          "post_unseen": {
+            "auc_delta": 0.06729986431478957,
+            "ci95": [
+              -0.046964043419267326,
+              0.17244911804613286
+            ]
+          },
+          "post_returning": {
+            "auc_delta": 0.1003276003276003,
+            "ci95": [
+              -0.03440827190827191,
+              0.244481981981982
+            ]
+          }
+        }
+      },
+      "matched_speeches": {
+        "pre": 443,
+        "post": 858
+      },
+      "distances": {
+        "all": {
+          "pre": {
+            "conservative": {
+              "speeches": 200,
+              "speakers": 68,
+              "dropped_empty": 0
+            },
+            "democratic": {
+              "speeches": 262,
+              "speakers": 99,
+              "dropped_empty": 0
+            },
+            "prt": 0.26471075445841974,
+            "apd": 0.9780837661082676
+          },
+          "post": {
+            "conservative": {
+              "speeches": 277,
+              "speakers": 70,
+              "dropped_empty": 0
+            },
+            "democratic": {
+              "speeches": 623,
+              "speakers": 110,
+              "dropped_empty": 0
+            },
+            "prt": 0.20343556483558156,
+            "apd": 0.9762374175646145
+          },
+          "signed_cosine": -0.020393498005443263
+        },
+        "without_cues": {
+          "pre": {
+            "conservative": {
+              "speeches": 200,
+              "speakers": 68,
+              "dropped_empty": 0
+            },
+            "democratic": {
+              "speeches": 262,
+              "speakers": 99,
+              "dropped_empty": 0
+            },
+            "prt": 0.27386595552876136,
+            "apd": 0.9792799735491106
+          },
+          "post": {
+            "conservative": {
+              "speeches": 277,
+              "speakers": 70,
+              "dropped_empty": 0
+            },
+            "democratic": {
+              "speeches": 623,
+              "speakers": 110,
+              "dropped_empty": 0
+            },
+            "prt": 0.2120963363468149,
+            "apd": 0.9774288019520662
+          },
+          "signed_cosine": -0.009930568393755196
+        }
+      }
+    },
+    "예산": {
+      "cells": {
+        "pre": {
+          "democratic": {
+            "exposures": 15870,
+            "speeches": 906,
+            "mentions": 1622,
+            "speakers": 114,
+            "meetings": 48,
+            "speeches_with_cues": 407,
+            "mentions_per_1000_speeches": 102.20541902961563
+          },
+          "conservative": {
+            "exposures": 11866,
+            "speeches": 506,
+            "mentions": 854,
+            "speakers": 69,
+            "meetings": 48,
+            "speeches_with_cues": 258,
+            "mentions_per_1000_speeches": 71.9703354121018
+          }
+        },
+        "post": {
+          "democratic": {
+            "exposures": 22247,
+            "speeches": 1124,
+            "mentions": 2033,
+            "speakers": 120,
+            "meetings": 51,
+            "speeches_with_cues": 526,
+            "mentions_per_1000_speeches": 91.38310783476423
+          },
+          "conservative": {
+            "exposures": 11049,
+            "speeches": 506,
+            "mentions": 794,
+            "speakers": 77,
+            "meetings": 47,
+            "speeches_with_cues": 239,
+            "mentions_per_1000_speeches": 71.86170694180468
+          }
+        }
+      },
+      "provisional_gate": true,
+      "excluded_cross_camp_speakers": 0,
+      "models": {
+        "majority": {
+          "pre_unseen": {
+            "speeches": 1412,
+            "speakers": 183,
+            "democratic": 114,
+            "conservative": 69,
+            "auc": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ],
+            "accuracy": 0.6229508196721312,
+            "balanced_accuracy": 0.5,
+            "meetings_both_camps": 43,
+            "within_meeting_auc": 0.5
+          },
+          "post_unseen": {
+            "speeches": 1630,
+            "speakers": 197,
+            "democratic": 120,
+            "conservative": 77,
+            "auc": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ],
+            "accuracy": 0.6091370558375635,
+            "balanced_accuracy": 0.5,
+            "meetings_both_camps": 44,
+            "within_meeting_auc": 0.5
+          },
+          "post_returning": {
+            "speeches": 1195,
+            "speakers": 131,
+            "democratic": 83,
+            "conservative": 48,
+            "auc": 0.5,
+            "ci95": [
+              0.5,
+              0.5
+            ],
+            "accuracy": 0.6335877862595419,
+            "balanced_accuracy": 0.5,
+            "meetings_both_camps": 39,
+            "within_meeting_auc": 0.5
+          }
+        },
+        "frequency": {
+          "pre_unseen": {
+            "speeches": 1412,
+            "speakers": 183,
+            "democratic": 114,
+            "conservative": 69,
+            "auc": 0.5009534706331045,
+            "ci95": [
+              0.4157116069158403,
+              0.5846713704551233
+            ],
+            "accuracy": 0.4918032786885246,
+            "balanced_accuracy": 0.5177345537757437,
+            "meetings_both_camps": 43,
+            "within_meeting_auc": 0.5057989801511397
+          },
+          "post_unseen": {
+            "speeches": 1630,
+            "speakers": 197,
+            "democratic": 120,
+            "conservative": 77,
+            "auc": 0.5638528138528139,
+            "ci95": [
+              0.4792180735930736,
+              0.6412364718614719
+            ],
+            "accuracy": 0.5329949238578681,
+            "balanced_accuracy": 0.5352272727272727,
+            "meetings_both_camps": 44,
+            "within_meeting_auc": 0.5432243531374548
+          },
+          "post_returning": {
+            "speeches": 1195,
+            "speakers": 131,
+            "democratic": 83,
+            "conservative": 48,
+            "auc": 0.601656626506024,
+            "ci95": [
+              0.5034889558232932,
+              0.7008032128514057
+            ],
+            "accuracy": 0.549618320610687,
+            "balanced_accuracy": 0.5567269076305221,
+            "meetings_both_camps": 39,
+            "within_meeting_auc": 0.6181084438437379
+          }
+        },
+        "logit": {
+          "pre_unseen": {
+            "speeches": 1412,
+            "speakers": 183,
+            "democratic": 114,
+            "conservative": 69,
+            "auc": 0.5363590134757182,
+            "ci95": [
+              0.451687643020595,
+              0.6303235443681667
+            ],
+            "accuracy": 0.6010928961748634,
+            "balanced_accuracy": 0.5453852021357741,
+            "meetings_both_camps": 43,
+            "within_meeting_auc": 0.5414043975588826
+          },
+          "post_unseen": {
+            "speeches": 1630,
+            "speakers": 197,
+            "democratic": 120,
+            "conservative": 77,
+            "auc": 0.4348484848484848,
+            "ci95": [
+              0.35458333333333336,
+              0.5154897186147186
+            ],
+            "accuracy": 0.5076142131979695,
+            "balanced_accuracy": 0.4492424242424242,
+            "meetings_both_camps": 44,
+            "within_meeting_auc": 0.41655777575563674
+          },
+          "post_returning": {
+            "speeches": 1195,
+            "speakers": 131,
+            "democratic": 83,
+            "conservative": 48,
+            "auc": 0.45331325301204817,
+            "ci95": [
+              0.35010040160642575,
+              0.5622740963855422
+            ],
+            "accuracy": 0.5343511450381679,
+            "balanced_accuracy": 0.47000502008032125,
+            "meetings_both_camps": 39,
+            "within_meeting_auc": 0.48676505955917715
+          }
+        },
+        "svm": {
+          "pre_unseen": {
+            "speeches": 1412,
+            "speakers": 183,
+            "democratic": 114,
+            "conservative": 69,
+            "auc": 0.5652173913043479,
+            "ci95": [
+              0.4811594202898551,
+              0.6598271039918637
+            ],
+            "accuracy": 0.6229508196721312,
+            "balanced_accuracy": 0.5657894736842105,
+            "meetings_both_camps": 43,
+            "within_meeting_auc": 0.5349986976232823
+          },
+          "post_unseen": {
+            "speeches": 1630,
+            "speakers": 197,
+            "democratic": 120,
+            "conservative": 77,
+            "auc": 0.4085497835497835,
+            "ci95": [
+              0.3283468614718615,
+              0.4902597402597403
+            ],
+            "accuracy": 0.49746192893401014,
+            "balanced_accuracy": 0.43625541125541123,
+            "meetings_both_camps": 44,
+            "within_meeting_auc": 0.40985728435260516
+          },
+          "post_returning": {
+            "speeches": 1195,
+            "speakers": 131,
+            "democratic": 83,
+            "conservative": 48,
+            "auc": 0.4367469879518072,
+            "ci95": [
+              0.338855421686747,
+              0.5437060742971888
+            ],
+            "accuracy": 0.5267175572519084,
+            "balanced_accuracy": 0.4508032128514056,
+            "meetings_both_camps": 39,
+            "within_meeting_auc": 0.47581820866134594
+          }
+        },
+        "cues": {
+          "pre_unseen": {
+            "speeches": 1412,
+            "speakers": 183,
+            "democratic": 114,
+            "conservative": 69,
+            "auc": 0.4730485634375795,
+            "ci95": [
+              0.39090230104246126,
+              0.5622965929316044
+            ],
+            "accuracy": 0.5191256830601093,
+            "balanced_accuracy": 0.4853165522501907,
+            "meetings_both_camps": 43,
+            "within_meeting_auc": 0.4740414627208648
+          },
+          "post_unseen": {
+            "speeches": 1630,
+            "speakers": 197,
+            "democratic": 120,
+            "conservative": 77,
+            "auc": 0.497943722943723,
+            "ci95": [
+              0.41702516233766235,
+              0.584142316017316
+            ],
+            "accuracy": 0.5634517766497462,
+            "balanced_accuracy": 0.529978354978355,
+            "meetings_both_camps": 44,
+            "within_meeting_auc": 0.4733093733979429
+          },
+          "post_returning": {
+            "speeches": 1195,
+            "speakers": 131,
+            "democratic": 83,
+            "conservative": 48,
+            "auc": 0.5775602409638554,
+            "ci95": [
+              0.4820281124497992,
+              0.6828815261044177
+            ],
+            "accuracy": 0.6030534351145038,
+            "balanced_accuracy": 0.5681475903614458,
+            "meetings_both_camps": 39,
+            "within_meeting_auc": 0.5118553514386848
+          }
+        },
+        "without_cues": {
+          "pre_unseen": {
+            "speeches": 1412,
+            "speakers": 183,
+            "democratic": 114,
+            "conservative": 69,
+            "auc": 0.5434782608695652,
+            "ci95": [
+              0.4615878464276633,
+              0.6352879481311976
+            ],
+            "accuracy": 0.6010928961748634,
+            "balanced_accuracy": 0.5396643783371472,
+            "meetings_both_camps": 43,
+            "within_meeting_auc": 0.5458671911329718
+          },
+          "post_unseen": {
+            "speeches": 1630,
+            "speakers": 197,
+            "democratic": 120,
+            "conservative": 77,
+            "auc": 0.44848484848484843,
+            "ci95": [
+              0.36762987012987014,
+              0.5271645021645022
+            ],
+            "accuracy": 0.5228426395939086,
+            "balanced_accuracy": 0.46639610389610386,
+            "meetings_both_camps": 44,
+            "within_meeting_auc": 0.4143334578127359
+          },
+          "post_returning": {
+            "speeches": 1195,
+            "speakers": 131,
+            "democratic": 83,
+            "conservative": 48,
+            "auc": 0.4467871485943775,
+            "ci95": [
+              0.3421059236947791,
+              0.5545494477911646
+            ],
+            "accuracy": 0.5190839694656488,
+            "balanced_accuracy": 0.4623493975903614,
+            "meetings_both_camps": 39,
+            "within_meeting_auc": 0.4938185271518604
+          }
+        },
+        "matched_target": {
+          "pre_unseen": {
+            "speeches": 1337,
+            "speakers": 181,
+            "democratic": 113,
+            "conservative": 68,
+            "auc": 0.5163977095262884,
+            "ci95": [
+              0.4279021343050495,
+              0.6060775637688705
+            ],
+            "accuracy": 0.6022099447513812,
+            "balanced_accuracy": 0.5379359708485164,
+            "meetings_both_camps": 42,
+            "within_meeting_auc": 0.5038106485980636
+          },
+          "post_unseen": {
+            "speeches": 1518,
+            "speakers": 195,
+            "democratic": 120,
+            "conservative": 75,
+            "auc": 0.41322222222222216,
+            "ci95": [
+              0.32755555555555554,
+              0.5014500000000001
+            ],
+            "accuracy": 0.5333333333333333,
+            "balanced_accuracy": 0.4633333333333334,
+            "meetings_both_camps": 42,
+            "within_meeting_auc": 0.4488511631018634
+          },
+          "post_returning": {
+            "speeches": 1115,
+            "speakers": 129,
+            "democratic": 82,
+            "conservative": 47,
+            "auc": 0.4501816294758692,
+            "ci95": [
+              0.34145692786715104,
+              0.5534574468085106
+            ],
+            "accuracy": 0.5193798449612403,
+            "balanced_accuracy": 0.4539439543331603,
+            "meetings_both_camps": 37,
+            "within_meeting_auc": 0.4863478212742919
+          }
+        },
+        "matched_control": {
+          "pre_unseen": {
+            "speeches": 1337,
+            "speakers": 181,
+            "democratic": 113,
+            "conservative": 68,
+            "auc": 0.6192087454450808,
+            "ci95": [
+              0.5372006767308694,
+              0.6948431806350859
+            ],
+            "accuracy": 0.6077348066298343,
+            "balanced_accuracy": 0.5423607496095784,
+            "meetings_both_camps": 42,
+            "within_meeting_auc": 0.5492323052357065
+          },
+          "post_unseen": {
+            "speeches": 1518,
+            "speakers": 195,
+            "democratic": 120,
+            "conservative": 75,
+            "auc": 0.5534444444444445,
+            "ci95": [
+              0.47287222222222225,
+              0.6384666666666666
+            ],
+            "accuracy": 0.5897435897435898,
+            "balanced_accuracy": 0.5316666666666667,
+            "meetings_both_camps": 42,
+            "within_meeting_auc": 0.48662657396550957
+          },
+          "post_returning": {
+            "speeches": 1115,
+            "speakers": 129,
+            "democratic": 82,
+            "conservative": 47,
+            "auc": 0.5843279709392839,
+            "ci95": [
+              0.4779449922158796,
+              0.6839906590555267
+            ],
+            "accuracy": 0.6201550387596899,
+            "balanced_accuracy": 0.5559159314997406,
+            "meetings_both_camps": 37,
+            "within_meeting_auc": 0.5539687127922422
+          }
+        }
+      },
+      "contrasts": {
+        "logit_minus_without_cues": {
+          "pre_unseen": {
+            "auc_delta": -0.00711924739384695,
+            "ci95": [
+              -0.02326786168319347,
+              0.008393719806763364
+            ]
+          },
+          "post_unseen": {
+            "auc_delta": -0.013636363636363613,
+            "ci95": [
+              -0.0352813852813853,
+              0.0048755411255411085
+            ]
+          },
+          "post_returning": {
+            "auc_delta": 0.006526104417670653,
+            "ci95": [
+              -0.011056726907630546,
+              0.024855672690763022
+            ]
+          }
+        },
+        "logit_minus_cues": {
+          "pre_unseen": {
+            "auc_delta": 0.06331045003813873,
+            "ci95": [
+              -0.04070525044495292,
+              0.17513507500635647
+            ]
+          },
+          "post_unseen": {
+            "auc_delta": -0.0630952380952382,
+            "ci95": [
+              -0.16734307359307357,
+              0.0447767857142857
+            ]
+          },
+          "post_returning": {
+            "auc_delta": -0.12424698795180722,
+            "ci95": [
+              -0.2557825050200803,
+              -0.0055095381526104135
+            ]
+          }
+        },
+        "matched_target_minus_matched_control": {
+          "pre_unseen": {
+            "auc_delta": -0.10281103591879237,
+            "ci95": [
+              -0.21889966163456528,
+              0.012626887038001041
+            ]
+          },
+          "post_unseen": {
+            "auc_delta": -0.14022222222222236,
+            "ci95": [
+              -0.2558,
+              -0.024147222222222323
+            ]
+          },
+          "post_returning": {
+            "auc_delta": -0.1341463414634147,
+            "ci95": [
+              -0.26311624286455626,
+              0.003373118837571354
+            ]
+          }
+        }
+      },
+      "matched_speeches": {
+        "pre": 1337,
+        "post": 1518
+      },
+      "distances": {
+        "all": {
+          "pre": {
+            "conservative": {
+              "speeches": 506,
+              "speakers": 69,
+              "dropped_empty": 0
+            },
+            "democratic": {
+              "speeches": 905,
+              "speakers": 114,
+              "dropped_empty": 1
+            },
+            "prt": 0.1834485129409984,
+            "apd": 0.9785292662652393
+          },
+          "post": {
+            "conservative": {
+              "speeches": 506,
+              "speakers": 77,
+              "dropped_empty": 0
+            },
+            "democratic": {
+              "speeches": 1122,
+              "speakers": 120,
+              "dropped_empty": 2
+            },
+            "prt": 0.196880060875252,
+            "apd": 0.9802019500091125
+          },
+          "signed_cosine": -0.01589547826144543
+        },
+        "without_cues": {
+          "pre": {
+            "conservative": {
+              "speeches": 506,
+              "speakers": 69,
+              "dropped_empty": 0
+            },
+            "democratic": {
+              "speeches": 905,
+              "speakers": 114,
+              "dropped_empty": 1
+            },
+            "prt": 0.19059371702218764,
+            "apd": 0.9793843084770711
+          },
+          "post": {
+            "conservative": {
+              "speeches": 506,
+              "speakers": 77,
+              "dropped_empty": 0
+            },
+            "democratic": {
+              "speeches": 1122,
+              "speakers": 120,
+              "dropped_empty": 2
+            },
+            "prt": 0.20254503021625614,
+            "apd": 0.9810469068746325
+          },
+          "signed_cosine": -0.016343052216128286
+        }
+      }
+    }
+  },
+  "seconds_analysis": 20.75
+}

@@ -1,0 +1,114 @@
+{
+ "total_meetings": 7293,
+ "available_meetings": 7278,
+ "processed_meetings": 7278,
+ "failures": {},
+ "errors": [],
+ "published": true,
+ "in_window": 3685,
+ "speeches": 15594,
+ "mentions": 21627,
+ "candidates": 145,
+ "bills": 134,
+ "unresolved": 0,
+ "upstream_state": "complete_with_unavailable",
+ "unavailable_ids": [
+  "40822",
+  "41478",
+  "41870",
+  "42042",
+  "42688",
+  "42691",
+  "43045",
+  "43291",
+  "43408",
+  "43528",
+  "43722",
+  "43879",
+  "43880",
+  "44028",
+  "47313"
+ ],
+ "upstream_sha256": "30634b02a1195cdd362868c97bfdad2187b77a8c1fa0b085bab6193c184b3e11",
+ "contexts_sha256": "37dc3161c307a7acff60d8a47869c60dcb1f214721d51e8c794321312d98fdc8",
+ "bills_sha256": "793d76f757ac06300a663e7dab2b86a593b9b1013fc69284b1a30e7ff3a3a17e",
+ "by_cell": [
+  {
+   "year": 2017,
+   "period": "post",
+   "camp": "conservative",
+   "speeches": 1708,
+   "mentions": 2359,
+   "speakers": 114,
+   "meetings": 507
+  },
+  {
+   "year": 2017,
+   "period": "post",
+   "camp": "democratic",
+   "speeches": 1772,
+   "mentions": 2487,
+   "speakers": 115,
+   "meetings": 490
+  },
+  {
+   "year": 2017,
+   "period": "pre",
+   "camp": "conservative",
+   "speeches": 1371,
+   "mentions": 1869,
+   "speakers": 124,
+   "meetings": 427
+  },
+  {
+   "year": 2017,
+   "period": "pre",
+   "camp": "democratic",
+   "speeches": 2867,
+   "mentions": 3950,
+   "speakers": 123,
+   "meetings": 580
+  },
+  {
+   "year": 2022,
+   "period": "post",
+   "camp": "conservative",
+   "speeches": 1568,
+   "mentions": 2137,
+   "speakers": 110,
+   "meetings": 433
+  },
+  {
+   "year": 2022,
+   "period": "post",
+   "camp": "democratic",
+   "speeches": 3235,
+   "mentions": 4715,
+   "speakers": 170,
+   "meetings": 598
+  },
+  {
+   "year": 2022,
+   "period": "pre",
+   "camp": "conservative",
+   "speeches": 1320,
+   "mentions": 1704,
+   "speakers": 103,
+   "meetings": 414
+  },
+  {
+   "year": 2022,
+   "period": "pre",
+   "camp": "democratic",
+   "speeches": 1753,
+   "mentions": 2406,
+   "speakers": 166,
+   "meetings": 454
+  }
+ ],
+ "groups_with_both_camps": {
+  "issue": 11,
+  "fixed": 4,
+  "bill": 3
+ }
+}

@@ -1,0 +1,48 @@
+{
+  "eligible_nouns": 1714,
+  "eligible_targets": 421,
+  "dev_targets": [
+    "산하",
+    "최소한",
+    "역량",
+    "조문",
+    "평균",
+    "대학",
+    "숫자",
+    "당사자",
+    "금년",
+    "민간",
+    "근거",
+    "중단",
+    "플랫폼",
+    "회의",
+    "부담",
+    "이야기",
+    "과거",
+    "이름",
+    "증액",
+    "오후"
+  ],
+  "requested": 100,
+  "per_camp": 60,
+  "attempted": 25575,
+  "rejected": 3205,
+  "skipped_donors": 112,
+  "skipped_jobs": 18,
+  "by_seed": {
+    "0": 20,
+    "1": 100,
+    "2": 100,
+    "3": 100
+  },
+  "unique_test_targets": 291,
+  "n_contexts": 57084,
+  "verified_swaps": 19200,
+  "levels": [
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.5
+  ]
+}

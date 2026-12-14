@@ -1,0 +1,144 @@
+{
+  "audit": {
+    "source_speeches": 15594,
+    "bill_speeches": 14,
+    "conflicting_camp_speeches": 0,
+    "previously_reviewed": 6,
+    "unknown_review_status": 0
+  },
+  "unavailable_meetings": 15,
+  "all": {
+    "total": {
+      "speeches": 14,
+      "speakers": 12,
+      "meeting_bills": 5,
+      "both_camps": 3,
+      "speaker_slots": 12,
+      "possible_speaker_combinations": 7,
+      "pairs": 4,
+      "paired_meetings": 3,
+      "paired_speakers": 8
+    },
+    "by_cell": [
+      {
+        "year": 2017,
+        "period": "pre",
+        "speeches": 0,
+        "speakers": 0,
+        "meeting_bills": 0,
+        "both_camps": 0,
+        "speaker_slots": 0,
+        "possible_speaker_combinations": 0,
+        "pairs": 0,
+        "paired_meetings": 0,
+        "paired_speakers": 0
+      },
+      {
+        "year": 2017,
+        "period": "post",
+        "speeches": 3,
+        "speakers": 3,
+        "meeting_bills": 1,
+        "both_camps": 1,
+        "speaker_slots": 3,
+        "possible_speaker_combinations": 2,
+        "pairs": 1,
+        "paired_meetings": 1,
+        "paired_speakers": 2
+      },
+      {
+        "year": 2022,
+        "period": "pre",
+        "speeches": 9,
+        "speakers": 7,
+        "meeting_bills": 3,
+        "both_camps": 1,
+        "speaker_slots": 7,
+        "possible_speaker_combinations": 4,
+        "pairs": 2,
+        "paired_meetings": 1,
+        "paired_speakers": 4
+      },
+      {
+        "year": 2022,
+        "period": "post",
+        "speeches": 2,
+        "speakers": 2,
+        "meeting_bills": 1,
+        "both_camps": 1,
+        "speaker_slots": 2,
+        "possible_speaker_combinations": 1,
+        "pairs": 1,
+        "paired_meetings": 1,
+        "paired_speakers": 2
+      }
+    ]
+  },
+  "new": {
+    "total": {
+      "speeches": 8,
+      "speakers": 8,
+      "meeting_bills": 4,
+      "both_camps": 1,
+      "speaker_slots": 8,
+      "possible_speaker_combinations": 2,
+      "pairs": 1,
+      "paired_meetings": 1,
+      "paired_speakers": 2
+    },
+    "by_cell": [
+      {
+        "year": 2017,
+        "period": "pre",
+        "speeches": 0,
+        "speakers": 0,
+        "meeting_bills": 0,
+        "both_camps": 0,
+        "speaker_slots": 0,
+        "possible_speaker_combinations": 0,
+        "pairs": 0,
+        "paired_meetings": 0,
+        "paired_speakers": 0
+      },
+      {
+        "year": 2017,
+        "period": "post",
+        "speeches": 3,
+        "speakers": 3,
+        "meeting_bills": 1,
+        "both_camps": 1,
+        "speaker_slots": 3,
+        "possible_speaker_combinations": 2,
+        "pairs": 1,
+        "paired_meetings": 1,
+        "paired_speakers": 2
+      },
+      {
+        "year": 2022,
+        "period": "pre",
+        "speeches": 5,
+        "speakers": 5,
+        "meeting_bills": 3,
+        "both_camps": 0,
+        "speaker_slots": 5,
+        "possible_speaker_combinations": 0,
+        "pairs": 0,
+        "paired_meetings": 0,
+        "paired_speakers": 0
+      },
+      {
+        "year": 2022,
+        "period": "post",
+        "speeches": 0,
+        "speakers": 0,
+        "meeting_bills": 0,
+        "both_camps": 0,
+        "speaker_slots": 0,
+        "possible_speaker_combinations": 0,
+        "pairs": 0,
+        "paired_meetings": 0,
+        "paired_speakers": 0
+      }
+    ]
+  }
+}

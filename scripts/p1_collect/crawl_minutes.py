@@ -25,6 +25,8 @@ def fetch(cid, retries=4):
             b = urllib.request.urlopen(urllib.request.Request(URL.format(cid), headers=UA), timeout=120).read()
             if len(b) < MIN_BYTES or b'class="speaker' not in b and b"spk_" not in b:
                 raise ValueError(f"no speaker blocks ({len(b)} bytes)")
+            if not b.rstrip().endswith(b"</html>"):
+                raise ValueError(f"truncated minutes ({len(b)} bytes)")
             return b
         except urllib.error.HTTPError as e:
             if e.code in (400, 404):     # 400 = no text view for this meeting (PDF/HWP only); don't retry

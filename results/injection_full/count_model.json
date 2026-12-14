@@ -1,0 +1,9 @@
+{
+  "fits": 84,
+  "dim": 100,
+  "window": 3,
+  "kept_vocabulary": 2500,
+  "m2": "TemporalReferencing",
+  "stamp": "0685b43052bcf1cde61326867238a5dee57fab300397e8208c1380c8b756e97c",
+  "elapsed_seconds": 161.7
+}

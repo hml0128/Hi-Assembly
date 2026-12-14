@@ -1,0 +1,12 @@
+{
+  "verified_sentences": 174903,
+  "mismatches": 0,
+  "corpus_sha256": "30634b02a1195cdd362868c97bfdad2187b77a8c1fa0b085bab6193c184b3e11",
+  "sample_sha256": "1f1bc7ba61cc80aebbedd53890907657f2f87e4241288443d8806ef6b92287f4",
+  "speeches_democratic": 718548,
+  "speeches_conservative": 460826,
+  "sentences_conservative": 87820,
+  "sentences_democratic": 87083,
+  "cap_per_camp": 90000,
+  "source": "speeches.jsonl.gz"
+}

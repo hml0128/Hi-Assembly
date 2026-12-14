@@ -1,0 +1,48 @@
+{
+  "eligible_nouns": 1099,
+  "eligible_targets": 324,
+  "dev_targets": [
+    "여야",
+    "의지",
+    "시행령",
+    "소속",
+    "화면",
+    "시점",
+    "지자체",
+    "주요",
+    "현장",
+    "검찰",
+    "이름",
+    "복지부",
+    "수입",
+    "수요",
+    "기준",
+    "특정",
+    "노력",
+    "비중",
+    "올해",
+    "요즘"
+  ],
+  "requested": 100,
+  "per_camp": 20,
+  "attempted": 7861,
+  "rejected": 750,
+  "skipped_donors": 76,
+  "skipped_jobs": 13,
+  "by_seed": {
+    "0": 20,
+    "1": 100,
+    "2": 100,
+    "3": 100
+  },
+  "unique_test_targets": 289,
+  "n_contexts": 19024,
+  "verified_swaps": 6400,
+  "levels": [
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.5
+  ]
+}

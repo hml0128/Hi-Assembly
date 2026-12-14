@@ -1,5 +1,11 @@
 # results/ — 국회 프로젝트 실험 결과
 
+## ‘책임’ 보조 실험
+
+[결과 요약](ASSEMBLY_FINDINGS.md) · [그래프와 집계 ZIP](Hi-Assembly-results.zip) · [실제 발언 분석](full_responsibility/README.md) · [합성 실험](injection_full/README.md) · [재현 방법](../docs/INJECTION_CHECK.md)
+
+## 기존 실험
+
 스크립트가 쓰는 JSON입니다. 손으로 고치지 않고, 보고서·문서의 숫자는 여기서 가져옵니다.
 
 | 파일 | 내용 | 만드는 스크립트 |

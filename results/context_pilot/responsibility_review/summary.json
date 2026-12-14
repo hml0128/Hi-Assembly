@@ -1,0 +1,78 @@
+{
+  "source": "Two separate AI passes with the same model, no human labels",
+  "total": 20,
+  "usable": 19,
+  "exact": 15,
+  "within_one": 19,
+  "quadratic_kappa": 0.8232558139534883,
+  "topic_agreement": 18,
+  "stance_agreement": 32,
+  "same_agenda": [
+    "P00010"
+  ],
+  "same_agenda_groups": {
+    "between": 1
+  },
+  "cells": {
+    "pre": {
+      "within": {
+        "n": 5,
+        "usable": 5,
+        "mean": 2.9
+      },
+      "between": {
+        "n": 5,
+        "usable": 5,
+        "mean": 2.7
+      }
+    },
+    "post": {
+      "within": {
+        "n": 5,
+        "usable": 4,
+        "mean": 2.625
+      },
+      "between": {
+        "n": 5,
+        "usable": 5,
+        "mean": 2.5
+      }
+    }
+  },
+  "correlations": {
+    "tfidf_cosine": {
+      "n": 19,
+      "spearman": 0.20632755122542715,
+      "leave_one_out": [
+        0.07757266216941705,
+        0.3254192068630677
+      ],
+      "zero_scores": 8
+    },
+    "without_cues_cosine": {
+      "n": 19,
+      "spearman": 0.19782893355481462,
+      "leave_one_out": [
+        0.06633024736225517,
+        0.3143505263575212
+      ],
+      "zero_scores": 8
+    },
+    "margin_gap": {
+      "n": 19,
+      "spearman": -0.10724259722176349,
+      "leave_one_out": [
+        -0.2324625570205864,
+        -0.03308534795797863
+      ],
+      "zero_scores": 0
+    }
+  },
+  "token_check": {
+    "pair_id": "P00014",
+    "post_hoc": true,
+    "scope": "merge 병원 + 장 in A only",
+    "before": 0.0,
+    "after": 0.15916390114272805
+  }
+}

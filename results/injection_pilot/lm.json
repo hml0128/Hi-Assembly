@@ -1,0 +1,46 @@
+{
+  "n": 19024,
+  "offset_verified": 19024,
+  "cropped": 0,
+  "target_contains_unk": 0,
+  "target_subwords": {
+    "1": 18664,
+    "2": 360
+  },
+  "source_sha256": "dd9737e1c241b0f95dda96ab6bef7d11aebd76070e76007ebea65453f5f82d7a",
+  "base_revision": "02f94ba5e3fcb7e2a58a390b8639b0fac974a8da",
+  "device": "cuda",
+  "batch_size": 24,
+  "max_batch_tokens": 3072,
+  "max_length": 512,
+  "dimension": 768,
+  "layers": [
+    -4,
+    -3,
+    -2,
+    -1
+  ],
+  "model_dtype": "torch.float16",
+  "pooling_dtype": "float32",
+  "output_dtype": "float32",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.3",
+  "models": {
+    "base": {
+      "checkpoint": "klue-roberta-base",
+      "load_seconds": 4.15,
+      "inference_seconds": 31.36,
+      "allocated_peak_mib": 288.42,
+      "matrix_sha256": "03260857bd43a49ab678bb7a55c58f4ce391aa6bce4eed17d84d14f277515516"
+    },
+    "tuned": {
+      "checkpoint": "klue-roberta-assembly-mini",
+      "load_seconds": 1.75,
+      "inference_seconds": 29.65,
+      "allocated_peak_mib": 289.05,
+      "matrix_sha256": "0be041763438ee696ebe7f5243500165add63b8a87dd6247d14d871be4ac0186"
+    }
+  },
+  "tokenize_seconds": 8.02,
+  "elapsed_seconds": 113.87
+}

@@ -1,0 +1,109 @@
+{
+  "ok": true,
+  "jobs_by_seed": {
+    "0": 20,
+    "1": 100,
+    "2": 100,
+    "3": 100
+  },
+  "unique_test_targets": 289,
+  "per_camp": 20,
+  "dev_test_target_overlap": 0,
+  "duplicate_targets_within_seed": 0,
+  "donor_rank_range": {
+    "near": [
+      11,
+      50
+    ],
+    "random": [
+      54,
+      1088
+    ]
+  },
+  "unique_sources": 12237,
+  "unique_contexts": 19024,
+  "unchanged_natural_contexts": 12629,
+  "single_swap_contexts": 6395,
+  "changes_outside_donor_span": 0,
+  "c3_removed_histogram": {
+    "dev": {
+      "0.05": {
+        "1": 20
+      },
+      "0.1": {
+        "1": 19,
+        "2": 1
+      },
+      "0.2": {
+        "2": 10,
+        "1": 7,
+        "3": 3
+      },
+      "0.35": {
+        "4": 7,
+        "2": 7,
+        "6": 1,
+        "5": 2,
+        "3": 3
+      },
+      "0.5": {
+        "5": 4,
+        "6": 3,
+        "2": 2,
+        "8": 1,
+        "3": 3,
+        "7": 2,
+        "4": 5
+      }
+    },
+    "test": {
+      "0.05": {
+        "1": 300
+      },
+      "0.1": {
+        "1": 286,
+        "2": 14
+      },
+      "0.2": {
+        "2": 139,
+        "1": 121,
+        "3": 33,
+        "4": 7
+      },
+      "0.35": {
+        "4": 81,
+        "2": 101,
+        "3": 58,
+        "1": 20,
+        "5": 28,
+        "7": 4,
+        "6": 8
+      },
+      "0.5": {
+        "6": 58,
+        "4": 100,
+        "3": 35,
+        "2": 44,
+        "8": 7,
+        "10": 4,
+        "5": 42,
+        "7": 7,
+        "9": 3
+      }
+    }
+  },
+  "natural_references": 12800,
+  "swap_references": 6400,
+  "swaps_per_positive": {
+    "0.05": 1,
+    "0.1": 2,
+    "0.2": 4,
+    "0.35": 7,
+    "0.5": 10
+  },
+  "score_rows": 12800,
+  "expected_score_rows": 12800,
+  "finite_metrics": 7,
+  "contexts_sha256": "dd9737e1c241b0f95dda96ab6bef7d11aebd76070e76007ebea65453f5f82d7a",
+  "scores_sha256": "b11b05df0f1355cf96185710f6416454c5bf785a5eb054388fc9fed243476c28"
+}

@@ -1,0 +1,19 @@
+{
+  "model": "klue-roberta-base",
+  "base_revision": "02f94ba5e3fcb7e2a58a390b8639b0fac974a8da",
+  "inputs": 101,
+  "dimension": 768,
+  "layers": [
+    -4,
+    -3,
+    -2,
+    -1
+  ],
+  "target_subwords": {
+    "1": 84,
+    "2": 17
+  },
+  "device": "cuda",
+  "sample": "2f8439a0379b33792e5979da7cfaf372847dfce6bd90ec8608ed92d07c20d70b",
+  "seconds": 39.55
+}

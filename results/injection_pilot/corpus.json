@@ -1,0 +1,10 @@
+{
+  "speeches_democratic": 38117,
+  "speeches_conservative": 22915,
+  "sentences_democratic": 27056,
+  "sentences_conservative": 16287,
+  "cap_per_camp": 30000,
+  "source": "speeches.jsonl.gz",
+  "content_tokens": 491591,
+  "noun_hits": 280261
+}
